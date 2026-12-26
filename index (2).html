@@ -1,0 +1,1474 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ethan Noãn — songs</title>
+<meta name="description" content="Ethan Noãn. Wildflowers &amp; Radio, SHIPWRECK, WEATHER, Knife with a Safe Side — songs about the things that stay unsaid.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;800;900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400;1,6..72,500&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--paper:#f3f1ea;--paper2:#eae7dc;--ink:#17212b;--ink-soft:#4c5864;--line:#17212b;
+--rust:#b4491f;--sky:#5d87a8;--header:62px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:"Libre Franklin",system-ui,sans-serif;line-height:1.55;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.serif{font-family:Newsreader,Georgia,serif}
+.hand{font-family:Caveat,cursive;color:var(--rust)}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+::selection{background:var(--rust);color:#fff}
+header{position:fixed;inset:0 0 auto 0;height:var(--header);z-index:60;display:flex;align-items:center;
+background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+border-bottom:1px solid transparent;transition:border-color .3s}
+header.solid{border-bottom-color:var(--ink)}
+.hbar{width:min(1240px,94vw);margin:0 auto;display:flex;align-items:center;gap:18px}
+.brand{font-weight:900;letter-spacing:.14em;font-size:.95rem;white-space:nowrap;text-transform:uppercase}
+.brand em{font-family:Newsreader,serif;font-style:italic;font-weight:500;text-transform:none;letter-spacing:0;color:var(--rust);font-size:1.15rem}
+nav{display:flex;gap:2px;margin-left:auto}
+nav a{position:relative;display:inline-flex;align-items:center;padding:9px 11px;font-size:.82rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-soft);min-height:40px;transition:color .25s}
+nav a svg{width:0;height:16px;opacity:0;transform:translateY(6px) scale(.6) rotate(-14deg);transition:all .38s cubic-bezier(.34,1.8,.5,1);color:var(--rust);flex:none}
+nav a:hover,nav a.active{color:var(--ink)}
+nav a:hover svg,nav a.active svg{width:16px;margin-right:6px;opacity:1;transform:none}
+nav a::after{content:"";position:absolute;left:11px;right:11px;bottom:4px;height:2px;background:var(--rust);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+nav a:hover::after,nav a.active::after{transform:scaleX(1)}
+.lang{display:flex;align-items:center;gap:6px;border:1.5px solid var(--ink);border-radius:999px;padding:5px 6px 5px 12px;flex:none;background:var(--paper)}
+.lang svg{width:15px;height:15px;color:var(--rust)}
+.lang select{font:inherit;font-size:.82rem;font-weight:700;background:none;border:0;color:var(--ink);cursor:pointer;outline:none;max-width:118px}
+.view{display:none}
+.view.on{display:block;animation:viewIn .5s ease both}
+@keyframes viewIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+/* hero — poster, not a banner */
+.hero{position:relative;min-height:100svh;display:grid;grid-template-columns:1.05fr .95fr;padding-top:var(--header)}
+.hero-type{display:flex;flex-direction:column;justify-content:center;padding:6vh 4vw 8vh max(4vw,calc((100vw - 1240px)/2));position:relative;z-index:2}
+.hero-type .where{font-size:.78rem;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--ink-soft)}
+.hero-type .where b{color:var(--rust)}
+.hero h1{font-size:clamp(3.6rem,9.5vw,8.2rem);line-height:.92;font-weight:900;letter-spacing:-.02em;text-transform:uppercase;margin:.18em 0 .1em}
+.hero h1 .noan{font-family:Newsreader,serif;font-style:italic;font-weight:500;text-transform:none;letter-spacing:-.01em;color:var(--rust)}
+.hero .lead{font-family:Newsreader,serif;font-size:clamp(1.15rem,2vw,1.4rem);line-height:1.45;max-width:30rem;color:#2c3844}
+.hero .note{font-size:1.5rem;transform:rotate(-2deg);margin-top:22px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border-radius:999px;font-weight:700;font-size:.92rem;min-height:48px;border:1.5px solid var(--ink);transition:transform .2s,background .2s,color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:scale(.98)}
+.btn-ink{background:var(--ink);color:var(--paper)}
+.btn-ink:hover{background:var(--rust);border-color:var(--rust)}
+.btn-line{background:transparent;color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--paper)}
+.btn svg{width:15px;height:15px;flex:none}
+.hero-photo{position:relative;overflow:hidden;min-height:52svh}
+.hero-photo .ph{position:absolute;inset:-5% 0;will-change:transform}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.hero-in>*{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.hero-in>*:nth-child(2){animation-delay:.1s}.hero-in>*:nth-child(3){animation-delay:.22s}
+.hero-in>*:nth-child(4){animation-delay:.34s}.hero-in>*:nth-child(5){animation-delay:.46s}
+@keyframes rise{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+section{padding:clamp(60px,9vw,110px) 0}
+.rule{border-top:2px solid var(--ink)}
+.sec-head{display:flex;align-items:baseline;gap:20px;flex-wrap:wrap;margin-bottom:14px}
+.sec-head h2{font-size:clamp(2.1rem,5vw,3.4rem);font-weight:900;letter-spacing:-.02em;text-transform:uppercase;line-height:1}
+.sec-head h2 em{font-family:Newsreader,serif;font-style:italic;font-weight:500;text-transform:none;color:var(--rust)}
+.sec-head .hand{font-size:1.45rem;transform:rotate(-1.5deg)}
+.sec-sub{font-family:Newsreader,serif;font-size:1.15rem;color:var(--ink-soft);max-width:38rem;margin-bottom:40px}
+.reveal{opacity:.12;transform:translateY(32px);transition:opacity .85s ease,transform .85s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.1s}.reveal.d2{transition-delay:.2s}.reveal.d3{transition-delay:.3s}
+/* tracklist — the back of the record */
+.tracks{border-top:2px solid var(--ink)}
+.row{display:grid;grid-template-columns:52px 84px 1fr auto;gap:20px;align-items:center;padding:20px 6px;border-bottom:1px solid color-mix(in srgb,var(--ink) 25%,transparent);transition:background .25s}
+.row:hover{background:var(--paper2)}
+.row .no{font-family:Newsreader,serif;font-style:italic;font-size:1.3rem;color:var(--ink-soft)}
+.row .cov{width:84px;height:84px}
+.row .cov-type{display:grid;place-items:center;text-align:center;padding:8px;background:var(--ink);color:var(--paper);font-family:Newsreader,serif;font-style:italic;font-size:.95rem;line-height:1.2}
+.row h3{font-size:clamp(1.35rem,3vw,2rem);font-weight:800;letter-spacing:-.01em;line-height:1.1}
+.row h3 .feel{font-family:Newsreader,serif;font-style:italic;font-weight:500;color:var(--rust);font-size:.62em;margin-left:10px;white-space:nowrap}
+.row p{color:var(--ink-soft);max-width:36rem;margin-top:4px;font-size:.96rem}
+.row .side{display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+.row .dur{font-variant-numeric:tabular-nums;font-weight:600;color:var(--ink-soft);font-size:.9rem}
+.playbtn{width:54px;height:54px;border-radius:50%;border:1.5px solid var(--ink);display:grid;place-items:center;transition:background .2s,color .2s,transform .2s;background:var(--paper)}
+.playbtn svg{width:19px;height:19px;margin-left:2px}
+.playbtn:hover{background:var(--rust);border-color:var(--rust);color:#fff;transform:scale(1.07)}
+.playbtn.playing{background:var(--rust);border-color:var(--rust);color:#fff}
+.playbtn.playing svg{margin-left:0}
+.soon-tag{font-size:.72rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--rust);border:1.5px solid var(--rust);padding:6px 12px;border-radius:999px;transform:rotate(-2deg);white-space:nowrap}
+.row .yt-link{font-size:.85rem;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.row .yt-link:hover{color:var(--rust)}
+/* lyric video feature */
+.feature{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(24px,4vw,54px);align-items:center;margin-bottom:56px}
+.player{position:relative;overflow:hidden;aspect-ratio:16/9;background:#000;cursor:pointer;border:1px solid var(--ink)}
+.player img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease,filter .8s}
+.player:hover img{transform:scale(1.04);filter:brightness(.85)}
+.player .play{position:absolute;inset:0;display:grid;place-items:center}
+.player .play>span{width:78px;height:78px;border-radius:50%;display:grid;place-items:center;background:var(--paper);color:var(--ink);transition:transform .3s,background .3s,color .3s}
+.player:hover .play>span{transform:scale(1.1);background:var(--rust);color:#fff}
+.player .play svg{width:26px;height:26px;margin-left:4px}
+.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.feature h3{font-size:clamp(2rem,4.4vw,3.2rem);font-weight:900;letter-spacing:-.02em;line-height:1}
+.feature .lyric{font-family:Newsreader,serif;font-style:italic;font-size:1.3rem;line-height:1.4;margin:16px 0;color:#2c3844}
+.feature .lyric b{color:var(--rust);font-weight:600}
+.feature p{color:var(--ink-soft);margin-bottom:22px}
+/* about */
+.about-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:clamp(28px,5vw,70px);align-items:center}
+.film{position:relative;overflow:hidden;aspect-ratio:4/5;border:1px solid var(--ink)}
+.film img{width:100%;height:100%;object-fit:cover;animation:kenburns 28s ease-in-out infinite alternate;will-change:transform}
+@keyframes kenburns{from{transform:scale(1.02)}to{transform:scale(1.15) translate(-2%,-2.5%)}}
+.about-txt p{font-family:Newsreader,serif;font-size:1.22rem;line-height:1.55;color:#2c3844;margin-bottom:18px}
+.about-txt p strong{color:var(--ink)}
+.about-txt .hand{font-size:1.6rem;display:block;transform:rotate(-1.5deg);margin:6px 0 26px}
+/* feelings */
+.feel-list{display:flex;flex-wrap:wrap;gap:38px 30px;margin-bottom:38px;padding-top:30px}
+.feel-btn{display:inline-flex;align-items:center;font-family:Newsreader,serif;font-style:italic;font-size:clamp(1.3rem,3vw,1.9rem);color:var(--ink-soft);padding:6px 2px;position:relative;transition:color .25s;min-height:44px}
+.feel-btn::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:3px;background:var(--rust);border-radius:3px;transform:scaleX(0);transform-origin:left;opacity:.45;transition:transform .45s cubic-bezier(.2,.7,.2,1),opacity .3s}
+.feel-btn:hover,.feel-btn:focus-visible,.feel-btn:active{color:var(--ink)}
+.feel-btn:focus-visible{outline:none}
+.feel-btn:hover::after,.feel-btn:focus-visible::after,.feel-btn:active::after{transform:scaleX(1)}
+.feel-btn.on{color:var(--ink)}
+.feel-btn.on::after{transform:scaleX(1);opacity:1}
+.feel-panel{display:grid;grid-template-columns:280px 1fr;gap:clamp(22px,4vw,48px);align-items:center;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);padding:32px 6px}
+.feel-panel .cov{width:100%;aspect-ratio:1}
+.feel-panel .cov-type{display:grid;place-items:center;background:var(--ink);color:var(--paper);font-family:Newsreader,serif;font-style:italic;font-size:1.7rem;text-align:center;padding:20px}
+.feel-panel h3{display:flex;align-items:center;gap:14px}
+.feel-panel h3{font-size:clamp(1.8rem,4vw,2.7rem);font-weight:900;letter-spacing:-.02em;line-height:1.05}
+.feel-panel p{font-family:Newsreader,serif;font-size:1.18rem;color:var(--ink-soft);margin:12px 0 22px;max-width:32rem}
+.emo-fade{animation:viewIn .45s ease both}
+/* emotion icons — hand-drawn, each one moving the way the feeling moves */
+.emo-ic{width:32px;height:32px;flex:none;overflow:visible;color:var(--ink-soft);transition:color .3s,transform .45s cubic-bezier(.34,1.6,.5,1)}
+/* o ícone mora dentro da palavra: só sai dela, subindo e se abrindo, quando o mouse (ou o toque) passa por cima */
+.feel-btn .emo-ic{position:absolute;left:50%;bottom:calc(100% - 13px);width:clamp(33px,3.2vw,39px);height:clamp(33px,3.2vw,39px);z-index:2;pointer-events:none;color:var(--ink);opacity:0;filter:blur(3px);transform:translate(-50%,21px) scale(.2) rotate(-14deg);transform-origin:50% 100%;transition:opacity .5s ease,filter .55s ease,transform .38s cubic-bezier(.4,0,.7,.4)}
+.feel-btn:hover .emo-ic,.feel-btn:focus-visible .emo-ic,.feel-btn:active .emo-ic{opacity:1;filter:blur(0);transform:translate(-50%,0) scale(1) rotate(0);transition:opacity .45s ease .05s,filter .6s ease,transform .72s cubic-bezier(.22,1.45,.36,1)}
+@media(hover:none){.feel-btn.on .emo-ic{opacity:1;filter:blur(0);transform:translate(-50%,0) scale(1) rotate(0);transition:opacity .45s ease .05s,filter .6s ease,transform .72s cubic-bezier(.22,1.45,.36,1)}}
+.feel-panel .emo-ic{width:44px;height:44px;color:var(--ink)}
+.emo-ic .rust{stroke:var(--rust)}
+.emo-ic .rust-f{fill:var(--rust);stroke:none}
+.emo-ic .sky{stroke:var(--sky)}
+.emo-ic .ic-moon{fill:rgba(180,73,31,.14);transform-box:fill-box;transform-origin:center;animation:moonRock 6.5s ease-in-out infinite alternate}
+@keyframes moonRock{from{transform:rotate(-3.5deg)}to{transform:rotate(3.5deg)}}
+.emo-ic .ic-star{transform-box:fill-box;transform-origin:center;animation:starTwinkle 2.6s ease-in-out infinite alternate}
+@keyframes starTwinkle{from{transform:scale(.65) rotate(-12deg);opacity:.45}to{transform:scale(1.18) rotate(10deg);opacity:1}}
+.emo-ic .ic-wave{animation:waveDrift 4.5s ease-in-out infinite alternate}
+@keyframes waveDrift{from{transform:translateX(-2.2px)}to{transform:translateX(2.2px)}}
+.emo-ic .ic-cloud{fill:rgba(93,135,168,.12);animation:cloudDrift 7s ease-in-out infinite alternate}
+@keyframes cloudDrift{from{transform:translateX(-1.6px)}to{transform:translateX(1.6px)}}
+.emo-ic .ic-rain{animation:rainFall 2.2s ease-in infinite}
+.emo-ic .ic-rain.r2{animation-delay:1.1s}
+@keyframes rainFall{0%{transform:translateY(-1.5px);opacity:0}35%{opacity:1}100%{transform:translateY(3.5px);opacity:0}}
+.emo-ic .ic-calm{transform-box:fill-box;transform-origin:center;animation:calmPulse 3.4s ease-in-out infinite alternate}
+@keyframes calmPulse{from{transform:scale(.8);opacity:.65}to{transform:scale(1.22);opacity:1}}
+.emo-ic .ic-feather{fill:rgba(180,73,31,.10);transform-box:fill-box;transform-origin:center;animation:featherFloat 5.5s ease-in-out infinite}
+@keyframes featherFloat{0%,100%{transform:translate(0,1.6px) rotate(-3.5deg)}50%{transform:translate(1.6px,-2.6px) rotate(4deg)}}
+.emo-ic .ic-glow{fill:rgba(224,138,95,.34);stroke:none;transform-box:fill-box;transform-origin:center;animation:glowPulse 3.2s ease-in-out infinite alternate}
+@keyframes glowPulse{from{transform:scale(.82);opacity:.55}to{transform:scale(1.15);opacity:1}}
+.emo-ic .ic-flame{transform-box:fill-box;transform-origin:50% 100%;animation:flameFlicker 1.7s ease-in-out infinite}
+@keyframes flameFlicker{0%,100%{transform:scaleY(1) skewX(0)}28%{transform:scaleY(1.1) skewX(-3.5deg)}55%{transform:scaleY(.94) skewX(2.5deg)}78%{transform:scaleY(1.06) skewX(-1.5deg)}}
+.emo-ic .ic-leaf{fill:rgba(180,73,31,.13);transform-box:fill-box;transform-origin:center;animation:leafFall 6.5s ease-in-out infinite}
+@keyframes leafFall{0%{transform:translate(2.5px,-4.5px) rotate(-11deg);opacity:.3}14%{opacity:1}52%{transform:translate(-3px,1.5px) rotate(9deg);opacity:1}86%{opacity:1}100%{transform:translate(2px,7px) rotate(-7deg);opacity:.3}}
+/* living covers — the sleeve lifts, light passes, the record peeks out */
+.covwrap{position:relative;display:block;transition:transform .55s cubic-bezier(.2,.7,.2,1)}
+.cov-img{display:block;position:relative;z-index:1;width:100%;height:100%;overflow:hidden;border:1px solid var(--ink);background:var(--ink);box-shadow:0 3px 10px rgba(23,33,43,.18);transition:box-shadow .55s}
+.cov-img img{width:100%;height:100%;object-fit:cover}
+.cov-img::before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;opacity:0}
+.cov-img::after{content:"";position:absolute;inset:-12% -32%;z-index:3;pointer-events:none;background:linear-gradient(112deg,transparent 38%,rgba(255,244,224,.38) 50%,transparent 62%);transform:translateX(-80%);transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.covwrap:hover,.covwrap.alive{transform:translateY(-4px) rotate(-.8deg) scale(1.03)}
+.covwrap:hover .cov-img,.covwrap.alive .cov-img{box-shadow:0 16px 30px rgba(23,33,43,.30)}
+.covwrap:hover .cov-img::after,.covwrap.alive .cov-img::after{transform:translateX(80%)}
+.covwrap .disc{display:none}
+.feel-panel .disc{display:block;position:absolute;left:4%;right:4%;top:2%;aspect-ratio:1;border-radius:50%;z-index:0;background:radial-gradient(circle at 50% 50%,#e8e0cf 0 7%,var(--rust) 7.5% 17%,#191919 18% 100%);box-shadow:0 10px 24px rgba(23,33,43,.35);transform:translateY(-6%);transition:transform .85s cubic-bezier(.2,.7,.2,1)}
+.feel-panel .disc::before{content:"";position:absolute;inset:0;border-radius:50%;background:repeating-radial-gradient(circle at 50% 50%,transparent 0 3px,rgba(255,255,255,.05) 3px 4px),conic-gradient(from 20deg,transparent 0 50deg,rgba(255,255,255,.16) 75deg,transparent 110deg,transparent 230deg,rgba(255,255,255,.10) 260deg,transparent 300deg);animation:discSpin 7s linear infinite;animation-play-state:paused}
+.feel-panel .covwrap:hover .disc,.feel-panel .covwrap.alive .disc{transform:translateY(-22%)}
+.feel-panel .covwrap:hover .disc::before,.feel-panel .covwrap.alive .disc::before{animation-play-state:running}
+@keyframes discSpin{to{transform:rotate(360deg)}}
+.feel-panel .covwrap{animation:covIn .6s cubic-bezier(.2,.7,.2,1) backwards}
+@keyframes covIn{from{opacity:0;transform:translateY(16px) rotate(-2.2deg) scale(.97)}}
+.row.reveal .covwrap{transform:rotate(-3deg) translateY(8px);transition:transform .7s cubic-bezier(.2,.7,.2,1) .06s}
+.row.reveal.in .covwrap{transform:none}
+.row.reveal.in .covwrap:hover,.row.reveal.in .covwrap.alive{transform:translateY(-4px) rotate(-.8deg) scale(1.03)}
+@keyframes covBreathe{from{transform:scale(1.03)}to{transform:scale(1.10) translate(-1.2%,-1%)}}
+@keyframes covSway{from{transform:scale(1.07) rotate(-.8deg) translateY(1.5px)}to{transform:scale(1.07) rotate(.8deg) translateY(-2.5px)}}
+.cov-wildflowers img{animation:covBreathe 9s ease-in-out infinite alternate}
+.cov-wildflowers .cov-img::before{background:radial-gradient(120% 90% at 50% 112%,rgba(224,122,58,.5),transparent 62%);animation:covGlow 6s ease-in-out infinite alternate}
+@keyframes covGlow{from{opacity:.22}to{opacity:.58}}
+.cov-shipwreck img{animation:covSway 7s ease-in-out infinite alternate}
+.cov-shipwreck .cov-img::before{background:linear-gradient(180deg,transparent 52%,rgba(38,64,84,.42));animation:covTide 7s ease-in-out infinite alternate}
+@keyframes covTide{from{opacity:.3}to{opacity:.75}}
+.cov-weather img{animation:covBreathe 11s ease-in-out infinite alternate}
+/* peace: nada de grade de linhas — só uma névoa macia e a luz calma da cabana respirando sobre a capa */
+.cov-weather .cov-img::before{background:radial-gradient(95% 72% at 50% 20%,rgba(255,246,230,.5),transparent 62%),radial-gradient(70% 55% at 50% 58%,rgba(255,176,92,.34),transparent 68%),linear-gradient(180deg,rgba(93,135,168,.16),transparent 52%,rgba(38,64,84,.2));animation:covCalm 8s ease-in-out infinite alternate}
+@keyframes covCalm{from{opacity:.32;transform:translateY(-1.6%) scale(1.02)}to{opacity:.68;transform:translateY(1.6%) scale(1.05)}}
+.cov-knife img{animation:covBreathe 13s ease-in-out infinite alternate}
+.cov-knife .cov-img::after{animation:covGlint 7.5s ease-in-out infinite}
+@keyframes covGlint{0%,52%{transform:translateX(-80%)}76%,100%{transform:translateX(80%)}}
+.cov-table img{animation:covBreathe 10s ease-in-out infinite alternate}
+.cov-table .cov-img::before{background:radial-gradient(90% 90% at 50% 45%,rgba(255,176,92,.4),transparent 66%);animation:covFlicker 4.5s ease-in-out infinite}
+@keyframes covFlicker{0%,100%{opacity:.3}22%{opacity:.58}45%{opacity:.4}68%{opacity:.66}85%{opacity:.45}}
+.cov-summer .cov-img::before{background:radial-gradient(circle at 50% 80%,rgba(224,122,58,.9) 0 15%,rgba(180,73,31,.38) 16% 30%,transparent 56%);animation:covSunset 9s ease-in-out infinite alternate}
+@keyframes covSunset{from{opacity:.9;transform:translateY(0)}to{opacity:.5;transform:translateY(9%)}}
+.cov-type span{position:relative;z-index:4}
+.player img{animation:covDrift 18s ease-in-out infinite alternate}
+@keyframes covDrift{from{transform:scale(1.02)}to{transform:scale(1.09) translate(-1.4%,-1.2%)}}
+body.is-playing .cov-wildflowers .cov-img{animation:covPulse 1.08s ease-in-out infinite alternate}
+@keyframes covPulse{from{box-shadow:0 3px 10px rgba(23,33,43,.18)}to{box-shadow:0 10px 26px rgba(180,73,31,.45)}}
+.playing-eq #radioCover{animation:radioPulse 1.08s ease-in-out infinite alternate}
+@keyframes radioPulse{from{transform:scale(1)}to{transform:scale(1.07)}}
+@media(prefers-reduced-motion:reduce){
+.emo-ic .ic-moon,.emo-ic .ic-star,.emo-ic .ic-wave,.emo-ic .ic-cloud,.emo-ic .ic-rain,.emo-ic .ic-calm,.emo-ic .ic-feather,.emo-ic .ic-glow,.emo-ic .ic-flame,.emo-ic .ic-leaf,
+.covwrap .cov-img img,.covwrap .cov-img::before,.covwrap .cov-img::after,.feel-panel .disc::before,.feel-panel .covwrap,.player img,
+body.is-playing .cov-wildflowers .cov-img,.playing-eq #radioCover{animation:none}
+}
+/* shop */
+.shop-head{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.stamp{display:inline-block;font-weight:900;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem;color:var(--rust);
+border:2.5px solid var(--rust);border-radius:6px;padding:7px 14px;transform:rotate(-3deg);opacity:.9}
+.prod-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:36px}
+.prod{text-align:left;width:100%;transition:transform .3s}
+.prod:hover{transform:translateY(-6px)}
+.prod .ph{display:block;overflow:hidden;border:1px solid var(--ink);aspect-ratio:1;position:relative}
+.prod .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.prod:hover .ph img{transform:scale(1.06)}
+.prod h3{font-size:1.25rem;font-weight:800;margin-top:14px}
+.prod p{color:var(--ink-soft);font-size:.94rem}
+.prod .price{font-family:Newsreader,serif;font-style:italic;color:var(--rust);font-size:1.05rem;margin-top:4px;display:block}
+.socials{border-top:2px solid var(--ink)}
+.social{display:flex;align-items:center;gap:20px;padding:24px 6px;border-bottom:1px solid color-mix(in srgb,var(--ink) 25%,transparent);transition:background .25s,padding-left .25s;min-height:84px}
+.social:hover{background:var(--paper2);padding-left:16px}
+.social .ic{width:50px;height:50px;flex:none;border:1.5px solid var(--ink);border-radius:50%;display:grid;place-items:center}
+.social .ic svg{width:22px;height:22px}
+.social b{font-size:1.3rem;font-weight:800;display:block;line-height:1.15}
+.social span{color:var(--ink-soft)}
+.social .arr{margin-left:auto;font-size:1.4rem;color:var(--rust)}
+footer{border-top:2px solid var(--ink);padding:40px 0 calc(110px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:baseline}
+.foot .big{font-weight:900;letter-spacing:.1em;text-transform:uppercase}
+.foot .big em{font-family:Newsreader,serif;font-style:italic;font-weight:500;text-transform:none;color:var(--rust)}
+.foot p{color:var(--ink-soft);font-size:.92rem}
+.page{padding:calc(var(--header) + 54px) 0 90px;min-height:80svh}
+.back{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:.9rem;padding:10px 0;min-height:42px}
+.back:hover{color:var(--rust)}
+.back svg{width:16px;height:16px}
+.prod-page{display:grid;grid-template-columns:1fr 1fr;gap:clamp(26px,5vw,64px);align-items:start;margin-top:12px}
+.prod-page .ph{border:1px solid var(--ink);overflow:hidden}
+.prod-page h1{font-size:clamp(2rem,4.6vw,3.2rem);font-weight:900;letter-spacing:-.02em;line-height:1.05;margin:14px 0}
+.prod-page p{color:var(--ink-soft);margin-bottom:16px;font-size:1.02rem}
+.sizes{display:flex;gap:10px;margin:8px 0 26px;flex-wrap:wrap}
+.size{width:52px;height:52px;border:1.5px solid var(--ink);font-weight:800;transition:all .2s;background:transparent}
+.size:hover{background:var(--paper2)}
+.size.on{background:var(--ink);color:var(--paper)}
+.lbl{font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;font-weight:800}
+.closed-box{border:2px dashed var(--rust);padding:20px;color:#5c2c16;background:color-mix(in srgb,var(--rust) 6%,var(--paper))}
+.closed-box b{color:var(--rust)}
+/* floating player — panel, or just a draggable button */
+.radio{position:fixed;z-index:80;width:min(320px,calc(100vw - 24px));background:var(--ink);color:var(--paper);
+border:1px solid var(--ink);box-shadow:0 22px 50px rgba(23,33,43,.4);overflow:hidden}
+.radio-head{display:flex;align-items:center;gap:12px;padding:12px 14px;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}
+.radio-head:active{cursor:grabbing}
+.radio-head img{width:46px;height:46px;object-fit:cover;flex:none;pointer-events:none}
+.radio-head .t{flex:1;min-width:0;pointer-events:none}
+.radio-head .t b{display:block;font-size:.95rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.radio-head .t span{font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;opacity:.65}
+.minbtn{width:36px;height:36px;flex:none;display:grid;place-items:center;border:1.5px solid color-mix(in srgb,var(--paper) 45%,transparent);border-radius:50%;color:var(--paper)}
+.minbtn:hover{border-color:var(--paper)}
+.minbtn svg{width:15px;height:15px}
+.progress{height:22px;display:flex;align-items:center;padding:0 14px;cursor:pointer}
+.progress .bar{height:3px;flex:1;background:color-mix(in srgb,var(--paper) 28%,transparent);position:relative}
+.progress .fill{position:absolute;inset:0 auto 0 0;width:0;background:var(--rust)}
+.times{display:flex;justify-content:space-between;padding:0 14px;font-size:.74rem;font-variant-numeric:tabular-nums;opacity:.75}
+.controls{display:flex;align-items:center;justify-content:center;gap:18px;padding:8px 14px 4px}
+.controls button{color:var(--paper);display:grid;place-items:center;width:44px;height:44px}
+.controls svg{width:20px;height:20px}
+.controls .main{width:56px;height:56px;border-radius:50%;background:var(--paper);color:var(--ink)}
+.controls .main:hover{background:var(--rust);color:#fff}
+.controls .main svg{width:22px;height:22px}
+.radio-tracks{padding:8px 8px 12px;display:grid;gap:2px}
+.rtrack{display:flex;align-items:center;gap:11px;width:100%;text-align:left;padding:9px 10px;min-height:46px;color:var(--paper);transition:background .2s}
+.rtrack:hover{background:rgba(243,241,234,.09)}
+.rtrack .n{font-family:Newsreader,serif;font-style:italic;color:#e08a5f;width:18px;flex:none}
+.rtrack .tt{flex:1;min-width:0}
+.rtrack .tt b{display:block;font-size:.92rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rtrack .tt span{font-size:.76rem;opacity:.65}
+.rtrack.on{background:rgba(180,73,31,.28)}
+.rtrack.soon{opacity:.55}
+.eq{display:flex;align-items:flex-end;gap:3px;height:18px;flex:none}
+.eq i{width:3.5px;border-radius:3px;background:#e08a5f;height:35%}
+.playing-eq .eq i{animation:eq 1s ease-in-out infinite}
+.eq i:nth-child(2){animation-delay:.18s}.eq i:nth-child(3){animation-delay:.36s}.eq i:nth-child(4){animation-delay:.1s}
+@keyframes eq{0%,100%{height:28%}50%{height:100%}}
+.mini{position:fixed;z-index:80;width:60px;height:60px;border-radius:50%;background:var(--ink);color:var(--paper);
+display:none;place-items:center;box-shadow:0 14px 34px rgba(23,33,43,.45);cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;border:2px solid var(--paper)}
+.mini:active{cursor:grabbing}
+.mini .eq i{background:#e08a5f}
+.mini .mini-play{display:grid;place-items:center}
+.mini .mini-play svg{width:22px;height:22px;margin-left:3px}
+body.radio-min .radio{display:none}
+body.radio-min .mini{display:grid}
+@media(max-width:920px){
+.hero{grid-template-columns:1fr;min-height:0;padding-top:0}
+.hero-photo{order:-1;height:58svh;min-height:380px;margin-top:var(--header)}
+.hero-photo img{object-position:50% 18%}
+.hero-type{padding:34px 4vw 54px}
+.feature,.about-grid,.prod-page{grid-template-columns:1fr}
+.feel-panel{grid-template-columns:1fr}
+.feel-panel .cov{max-width:300px}
+.prod-grid{grid-template-columns:1fr}
+.row{grid-template-columns:64px 1fr auto;gap:14px}
+.row .no{display:none}
+.row .cov{width:64px;height:64px}
+.row h3 .feel{display:block;margin-left:0;margin-top:2px}
+}
+@media(max-width:700px){
+:root{--header:100px}
+header{height:auto;padding:8px 0 6px}
+.hbar{flex-wrap:wrap;gap:4px 10px}
+nav{order:3;width:100%;margin-left:0;justify-content:space-between}
+nav a{padding:8px 5px;font-size:.74rem;min-height:38px}
+nav a::after{left:5px;right:5px}
+.lang{margin-left:auto}
+.lang select{max-width:96px}
+.brand{font-size:.85rem}
+}
+@media(prefers-reduced-motion:reduce){
+*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+html{scroll-behavior:auto}.reveal{opacity:1;transform:none}
+}
+
+/* rosto inteiro no começo */
+.hero-photo img{object-position:50% 42%}
+@media(max-width:920px){.hero-photo img{object-position:50% 40%}}
+/* barzinho do Texas — ilustração pintada em camadas, personagens 2D desenhados */
+.bar-frame{position:relative;overflow:hidden;border:1px solid var(--ink);aspect-ratio:16/9;background:#2a1a10}
+.bar-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+/* janela: árvores longe, lá fora, atrás do vidro */
+.bar-window{position:absolute;left:50.3%;top:28.3%;width:16%;height:22.9%;overflow:hidden;pointer-events:none;
+box-shadow:inset 0 0 0 2px rgba(10,16,26,.55),inset 0 10px 18px rgba(6,10,18,.65),inset 0 -8px 14px rgba(6,10,18,.5)}
+.bar-window::after{content:"";position:absolute;inset:0;z-index:3;
+background:linear-gradient(112deg,transparent 18%,rgba(205,225,242,.13) 34%,transparent 48%,rgba(205,225,242,.08) 62%,transparent 74%)}
+.bar-tree{position:absolute;bottom:-1%;transform-origin:50% 100%;opacity:.92;animation:treeSway 2.6s steps(3,end) infinite alternate}
+.bar-tree.t1{left:2%;height:86%}
+.bar-tree.t2{left:37%;height:68%;animation-duration:3.4s;animation-delay:.7s}
+.bar-tree.t3{left:69%;height:52%;animation-duration:2.2s;animation-delay:1.3s}
+@keyframes treeSway{from{transform:rotate(-.7deg)}to{transform:rotate(.9deg)}}
+/* vento só lá fora, atravessando o vidro da janela */
+.bar-wind{position:absolute;left:-55%;width:52%;height:2.6%;border-radius:999px;z-index:2;
+background:rgba(205,228,245,.4);filter:blur(2.5px);opacity:0;animation:windPass 5.6s steps(16,end) infinite}
+.bar-wind.w1{top:30%}
+.bar-wind.w2{top:52%;width:40%;animation-delay:2.9s}
+@keyframes windPass{0%{transform:translateX(0);opacity:0}20%{opacity:.5}72%{opacity:.35}100%{transform:translateX(310%);opacity:0}}
+/* pessoas do fundo: simples, poucos frames */
+.bar-patron{position:absolute;pointer-events:none;filter:brightness(.9) saturate(.94) blur(.4px);transform-origin:50% 100%}
+.bar-patron.p-woman{left:50.4%;top:36.5%;height:30%;z-index:2}
+.bar-patron.p-sleep{left:60.4%;top:38%;height:28.5%;z-index:2;animation:patronBreath 3.8s steps(3,end) infinite alternate}
+.bar-patron.p-man{left:88.6%;top:39.5%;height:42%;z-index:2}
+.bar-playing .bar-patron.p-woman{animation:patronSway 1.08s steps(3,end) infinite alternate}
+.bar-playing .bar-patron.p-man{animation:patronTap .54s steps(2,end) infinite alternate}
+@keyframes patronSway{from{transform:rotate(-1.1deg)}to{transform:rotate(1.1deg) translateY(-2px)}}
+@keyframes patronTap{from{transform:translateY(0)}to{transform:translateY(-3px)}}
+@keyframes patronBreath{from{transform:scaleY(1)}to{transform:scaleY(1.012) translateY(-1px)}}
+.bar-contact{position:absolute;border-radius:50%;pointer-events:none;
+background:radial-gradient(ellipse at center,rgba(16,7,2,.5),rgba(16,7,2,0) 68%)}
+.bar-ethan-shadow{position:absolute;left:13.5%;top:70.6%;width:20%;height:4.2%;border-radius:50%;background:radial-gradient(ellipse at center,rgba(18,8,3,.5),rgba(18,8,3,0) 68%);pointer-events:none}
+.bar-ethan{position:absolute;left:12.25%;top:12.5%;width:22.5%;z-index:2;pointer-events:none}
+.bar-ethan img{width:100%;height:auto}
+.bar-ethan .mouth{position:absolute;inset:0;opacity:0}
+.bar-playing .bar-ethan{animation:ethanBob .54s steps(2,end) infinite alternate}
+@keyframes ethanBob{from{transform:translateY(0)}to{transform:translateY(-4px)}}
+.bar-playing .mouth-half{animation:mouthHalf .54s steps(1,end) infinite}
+.bar-playing .mouth-open{animation:mouthOpen .54s steps(1,end) infinite}
+@keyframes mouthHalf{0%,100%{opacity:1}33%{opacity:0}66%{opacity:1}}
+@keyframes mouthOpen{0%,100%{opacity:0}33%{opacity:1}66%{opacity:0}}
+/* caixa de som pintada: o hover segue a silhueta dela */
+.speaker-hot{position:absolute;left:33.1%;top:20.8%;width:10.6%;height:47.2%;cursor:pointer;padding:0;background:none;z-index:2}
+.speaker-hot svg{width:100%;height:100%;display:block;overflow:visible}
+.speaker-hot polygon{fill:rgba(255,205,140,0);stroke:rgba(243,229,200,0);stroke-width:2;stroke-dasharray:6 5;stroke-linejoin:round;vector-effect:non-scaling-stroke;transition:fill .25s,stroke .25s}
+.speaker-hot:hover polygon,.speaker-hot:focus-visible polygon{fill:rgba(255,205,140,.16);stroke:rgba(243,229,200,.95)}
+.speaker-hot:focus-visible{outline:none}
+.speaker-tag{position:absolute;left:34.4%;top:15.6%;z-index:6;font-size:clamp(1.05rem,2.6vw,1.7rem);color:var(--paper);
+transform:rotate(-4deg);text-shadow:0 2px 14px rgba(0,0,0,.9);pointer-events:none}
+.bar-notes{position:absolute;left:44.8%;top:30%;z-index:2;pointer-events:none;color:#f0c98a;font-family:Newsreader,serif}
+.bar-notes i{position:absolute;opacity:0;font-style:italic;line-height:1}
+.bar-notes .n1{font-size:clamp(18px,3.2vw,40px)}
+.bar-notes .n2{left:32px;top:-30px;font-size:clamp(14px,2.5vw,31px)}
+.bar-notes .n3{left:-18px;top:-52px;font-size:clamp(12px,2vw,25px)}
+.bar-playing .bar-notes i{animation:noteFloat 2.6s ease-in infinite}
+.bar-playing .bar-notes .n2{animation-delay:.85s}
+.bar-playing .bar-notes .n3{animation-delay:1.7s}
+@keyframes noteFloat{0%{opacity:0;transform:translateY(10px) rotate(-4deg)}22%{opacity:1}100%{opacity:0;transform:translateY(-64px) rotate(7deg)}}
+/* ouvinte aleatório em primeiro plano: costas da cabeça tomando metade da tela */
+.bar-listener{position:absolute;right:-5%;bottom:-7%;width:58%;z-index:5;pointer-events:none;
+filter:blur(1.6px) brightness(.97);transform-origin:62% 100%}
+.bar-playing .bar-listener{animation:listenerSway 2.16s steps(4,end) infinite alternate}
+@keyframes listenerSway{from{transform:rotate(-.35deg) translateY(0)}to{transform:rotate(.35deg) translateY(-3px)}}
+@media(max-width:700px){.bar-listener{width:68%;right:-16%;bottom:-5%}}
+@media(prefers-reduced-motion:reduce){.bar-playing .bar-listener{animation:none}}
+.prod-cat{display:block;font-size:.72rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--rust);margin-top:14px}
+.prod-meta{font-weight:700;color:var(--ink);margin-top:-6px}
+.bar-controls{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:24px}
+.bar-now{font-family:Newsreader,serif;font-style:italic;font-size:1.12rem;color:var(--ink-soft)}
+.bar-now b{font-style:normal;color:var(--ink)}
+.secret-btn{margin-left:auto;font-size:1.55rem;transform:rotate(-1.5deg);padding:8px 4px;min-height:44px}
+.secret-btn:hover{text-decoration:underline;text-underline-offset:4px}
+.stems{overflow:hidden;max-height:0;opacity:0;visibility:hidden;transition:max-height .8s cubic-bezier(.3,.9,.25,1),opacity .6s,visibility 0s .8s}
+.stems.open{max-height:760px;opacity:1;visibility:visible;transition:max-height .8s cubic-bezier(.3,.9,.25,1),opacity .6s}
+.stems-inner{margin-top:22px;border:2px solid var(--ink);background:var(--paper2);padding:26px clamp(18px,4vw,36px)}
+.stems-inner h3{font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:900;letter-spacing:-.02em;text-transform:uppercase;line-height:1}
+.stems-sub{font-family:Newsreader,serif;font-size:1.12rem;color:var(--ink-soft);margin-top:10px;max-width:40rem}
+.stem-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:24px}
+.stem{text-align:left;border:1.5px solid var(--ink);background:var(--paper);padding:16px 16px 14px;opacity:.6;transition:background .3s,color .3s,opacity .3s,transform .3s}
+.stem:hover{transform:translateY(-3px)}
+.stem.on{background:var(--ink);color:var(--paper);opacity:1}
+.stem .s-name{font-family:Newsreader,serif;font-style:italic;font-size:1.4rem;line-height:1.1}
+.stem .s-desc{font-size:.85rem;color:var(--ink-soft);margin-top:4px;line-height:1.4}
+.stem.on .s-desc{color:color-mix(in srgb,var(--paper) 72%,transparent)}
+.stem .s-bars{display:flex;gap:3px;align-items:flex-end;height:22px;margin-top:12px}
+.stem .s-bars i{width:4px;height:30%;background:var(--rust)}
+.stem.on.playing .s-bars i{animation:eq 1s ease-in-out infinite}
+.stem .s-bars i:nth-child(2){animation-delay:.16s}.stem .s-bars i:nth-child(3){animation-delay:.32s}
+.stem .s-bars i:nth-child(4){animation-delay:.08s}.stem .s-bars i:nth-child(5){animation-delay:.24s}
+.stem .s-state{margin-top:12px;font-size:.72rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--rust)}
+.stems-note{font-family:Newsreader,serif;font-style:italic;color:var(--ink-soft);margin-top:20px;max-width:40rem}
+/* mini tela do YouTube */
+.yt-mini{position:fixed;left:14px;bottom:calc(14px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:85;
+width:min(430px,calc(100vw - 28px));background:var(--ink);color:var(--paper);border:1px solid var(--ink);
+box-shadow:0 24px 54px rgba(23,33,43,.45);display:none}
+.yt-mini.open{display:block;animation:viewIn .45s ease both}
+.yt-bar{display:flex;align-items:center;gap:12px;padding:11px 14px}
+.yt-bar .t{flex:1;min-width:0;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.yt-bar .where{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;opacity:.65}
+.yt-screen{aspect-ratio:16/9;background:#000}
+.yt-screen iframe{width:100%;height:100%;border:0;display:block}
+.yt-soon{height:100%;display:grid;place-items:center;text-align:center;padding:24px;background:var(--paper);color:var(--ink)}
+.yt-soon .hand{font-size:2.1rem;line-height:1.05}
+.yt-soon p{font-family:Newsreader,serif;color:var(--ink-soft);margin:10px 0 16px;max-width:22rem}
+@media(max-width:700px){.yt-mini{bottom:calc(92px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}}
+/* loja: material e detalhes */
+.prod .ph img{object-position:center 18%}
+.prod .material{font-size:.82rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft);margin-top:6px;display:block}
+.prod-page .ph img{width:100%;max-height:78svh;object-fit:cover;object-position:center 18%}
+.specs{border-top:2px solid var(--ink);margin:6px 0 26px}
+.specs div{display:grid;grid-template-columns:118px 1fr;gap:14px;padding:11px 2px;border-bottom:1px solid color-mix(in srgb,var(--ink) 25%,transparent)}
+.specs dt{font-size:.72rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--rust);padding-top:3px}
+.specs dd{color:#2c3844}
+.row .yt-label{font-size:.74rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--rust);white-space:nowrap}
+/* ícones sociais no cabeçalho */
+.head-socials{display:flex;gap:6px;flex:none}
+.head-socials a{width:38px;height:38px;border:1.5px solid var(--ink);border-radius:50%;display:grid;place-items:center;transition:background .22s,color .22s,transform .22s;background:var(--paper)}
+.head-socials a svg{width:17px;height:17px}
+.head-socials a:hover{background:var(--rust);border-color:var(--rust);color:#fff;transform:translateY(-2px) rotate(-4deg)}
+@media(max-width:700px){
+.head-socials{margin-left:auto;gap:5px}
+.head-socials a{width:32px;height:32px}
+.head-socials a svg{width:15px;height:15px}
+.lang{margin-left:0;padding:4px 4px 4px 9px}
+.lang select{max-width:84px;font-size:.78rem}
+}
+/* estúdio: câmera gravando ele lá dentro */
+.studio-frame{position:relative;overflow:hidden;border:1px solid var(--ink);background:#120b08;aspect-ratio:16/9}
+.studio-frame video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 38%}
+.studio-rec{position:absolute;top:16px;left:18px;z-index:3;display:flex;align-items:center;gap:9px;color:#f3f1ea;
+font-size:.72rem;font-weight:800;letter-spacing:.24em;text-transform:uppercase;text-shadow:0 1px 10px rgba(0,0,0,.8);pointer-events:none}
+.studio-rec i{width:11px;height:11px;border-radius:50%;background:#e23b2e;box-shadow:0 0 12px rgba(226,59,46,.9);animation:recBlink 1.6s steps(1,end) infinite}
+@keyframes recBlink{0%,62%{opacity:1}63%,100%{opacity:.18}}
+.studio-tc{position:absolute;top:16px;right:18px;z-index:3;color:#f3f1ea;font-size:.78rem;font-weight:700;
+font-variant-numeric:tabular-nums;letter-spacing:.14em;text-shadow:0 1px 10px rgba(0,0,0,.8);pointer-events:none}
+.studio-vf{position:absolute;width:26px;height:26px;z-index:3;pointer-events:none;opacity:.75}
+.studio-vf.tl{top:12px;left:12px;border-top:2px solid #f3f1ea;border-left:2px solid #f3f1ea}
+.studio-vf.tr{top:12px;right:12px;border-top:2px solid #f3f1ea;border-right:2px solid #f3f1ea}
+.studio-vf.bl{bottom:12px;left:12px;border-bottom:2px solid #f3f1ea;border-left:2px solid #f3f1ea}
+.studio-vf.br{bottom:12px;right:12px;border-bottom:2px solid #f3f1ea;border-right:2px solid #f3f1ea}
+/* bar sem bordas: fusão curta e suave com o papel — cena nítida até a beirada, só derrete nos últimos pixels */
+.bar-frame{border:0;
+-webkit-mask-image:linear-gradient(to right,transparent,rgba(0,0,0,.38) .6%,rgba(0,0,0,.82) 1.2%,#000 1.8%,#000 98.2%,rgba(0,0,0,.82) 98.8%,rgba(0,0,0,.38) 99.4%,transparent),linear-gradient(to bottom,transparent,rgba(0,0,0,.38) .95%,rgba(0,0,0,.82) 1.9%,#000 2.8%,#000 97.2%,rgba(0,0,0,.82) 98.1%,rgba(0,0,0,.38) 99.05%,transparent);
+-webkit-mask-composite:source-in;
+mask-image:linear-gradient(to right,transparent,rgba(0,0,0,.38) .6%,rgba(0,0,0,.82) 1.2%,#000 1.8%,#000 98.2%,rgba(0,0,0,.82) 98.8%,rgba(0,0,0,.38) 99.4%,transparent),linear-gradient(to bottom,transparent,rgba(0,0,0,.38) .95%,rgba(0,0,0,.82) 1.9%,#000 2.8%,#000 97.2%,rgba(0,0,0,.82) 98.1%,rgba(0,0,0,.38) 99.05%,transparent);
+mask-composite:intersect}
+.stems{scroll-margin-top:calc(var(--header) + 14px)}
+/* galeria da peça: três fotos */
+.prod-gallery .ph img{transition:opacity .3s ease}
+.prod-thumbs{display:flex;gap:10px;margin-top:12px}
+.prod-thumb{width:84px;height:84px;flex:none;overflow:hidden;border:1.5px solid var(--ink);padding:0;background:var(--paper2);
+opacity:.62;transition:opacity .25s,transform .25s,border-color .25s}
+.prod-thumb img{width:100%;height:100%;object-fit:cover;object-position:center 18%}
+.prod-thumb:hover{opacity:1;transform:translateY(-3px)}
+.prod-thumb.on{opacity:1;border-color:var(--rust);box-shadow:0 8px 18px rgba(180,73,31,.28)}
+</style>
+</head>
+<body class="radio-min">
+<header id="header">
+<div class="hbar">
+<a class="brand" href="#home">Ethan <em>Noãn</em></a>
+<nav id="nav" aria-label="Main">
+<a href="#home" data-route="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg><span data-i="navHome">Home</span></a>
+<a href="#about" data-route="about"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20.2 3.8a6 6 0 0 0-8.5 0L5 10.5V19h8.5l6.7-6.7a6 6 0 0 0 0-8.5z"/><path d="m16 8-9.5 9.5"/><path d="M17.5 15H9"/></svg><span data-i="navAbout">About</span></a>
+<a href="#music" data-route="music"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg><span data-i="navMusic">Music</span></a>
+<a href="#shop" data-route="shop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h15l-1.5 9h-12z"/><path d="M6 7 5 3H2"/><circle cx="9" cy="20" r="1.6"/><circle cx="18" cy="20" r="1.6"/></svg><span data-i="navShop">Shop</span></a>
+<a href="#contact" data-route="contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><span data-i="navContact">Contact</span></a>
+</nav>
+<div class="head-socials">
+<a href="https://www.youtube.com/@ethanno%C3%A3n" target="_blank" rel="noopener" aria-label="YouTube — @ethannoãn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3z" fill="currentColor" stroke="none"/></svg></a>
+<a href="https://www.instagram.com/ethannoan_" target="_blank" rel="noopener" aria-label="Instagram — @ethannoan_"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.15" fill="currentColor" stroke="none"/></svg></a>
+<a href="https://www.tiktok.com/@ethanwalkerfolk" target="_blank" rel="noopener" aria-label="TikTok — @ethanwalkerfolk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 12.5a3.8 3.8 0 1 0 3.8 3.8V4.5c.6 2.6 2.5 4.4 5.2 4.7"/></svg></a>
+</div>
+<label class="lang"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+<select id="langSel" aria-label="Language / Idioma">
+<option value="en">English</option>
+<option value="pt">Português (BR)</option>
+<option value="es">Español</option>
+<option value="fr">Français</option>
+</select></label>
+</div>
+</header>
+<main>
+<div class="view" id="view-home">
+<div class="hero">
+<div class="hero-type hero-in">
+<p class="where" data-i="heroWhere">Indie folk · <b>Texas voice</b></p>
+<h1>Ethan<br><span class="noan">Noãn</span></h1>
+<p class="lead" data-i="heroLead">Songs about a mind going under, a table where nobody's missing, and the quiet of being someone's calm centre.</p>
+<p class="hand note" data-i="heroNote">— press play, stay a while</p>
+<div class="hero-cta">
+<button class="btn btn-ink" data-yt="shipwreck"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><span data-i="heroPlay">Play SHIPWRECK</span></button>
+<a class="btn btn-line" href="#music" data-i="heroAll">All the songs</a>
+</div>
+</div>
+<div class="hero-photo"><div class="ph" id="heroMedia"><img src="arquivo01.webp" alt="Ethan Noãn in a tan cowboy hat and navy bandana, shot from below against a clear blue sky"></div></div>
+</div>
+
+<section class="rule">
+<div class="wrap">
+<div class="sec-head reveal"><h2 data-i="songsH">The <em>songs</em></h2><span class="hand" data-i="songsNote">in the order they found me</span></div>
+<p class="sec-sub reveal" data-i="songsSub">Three of them play right here. The rest are on their way — follow the channel so you don't miss them.</p>
+<div id="homeSongs"></div>
+</div>
+</section>
+
+<section class="rule">
+<div class="wrap about-grid">
+<figure class="film reveal"><img src="arquivo02.webp" alt="Ethan Noãn sitting in a ski gondola in a dark grey hoodie with his small E logo on the chest, snowy mountains behind him"></figure>
+<div class="about-txt">
+<div class="sec-head reveal"><h2 data-i="aboutH">About <em>Ethan</em></h2></div>
+<p class="reveal d1" data-i="aboutP1">Ethan Noãn is an <strong>indie folk</strong> singer. He writes his own songs and posts new music every week.</p>
+<p class="reveal d2" data-i="aboutP2">You can listen to the songs here on the site and on YouTube.</p>
+<span class="hand reveal d3" data-i="aboutNote">— new song every week</span>
+<a class="btn btn-line reveal d3" href="#about" data-i="aboutBtn">More about Ethan</a>
+</div>
+</div>
+</section>
+
+
+
+<section class="rule" id="studioWrap">
+<div class="wrap">
+<div class="sec-head reveal"><h2 data-i="studioH">In the studio, <em>just the voice</em></h2><span class="hand" data-i="studioNote">just him and the mic</span></div>
+<figure class="studio-frame reveal d1" id="studioFrame">
+<video id="studioVideo" src="arquivo03.m4a" poster="arquivo04.jpg" muted loop playsinline preload="metadata" aria-label="Ethan Noãn standing in profile singing into a studio microphone inside the glass booth, filmed with a shaky handheld camera from outside the booth, where the engineer watches the recording screen"></video>
+<span class="studio-rec" aria-hidden="true"><i></i>Rec</span>
+<span class="studio-tc" id="studioTc" aria-hidden="true">00:00:00</span>
+<span class="studio-vf tl" aria-hidden="true"></span><span class="studio-vf tr" aria-hidden="true"></span>
+<span class="studio-vf bl" aria-hidden="true"></span><span class="studio-vf br" aria-hidden="true"></span>
+</figure>
+</div>
+</section>
+
+<section class="rule">
+<div class="wrap">
+<div class="sec-head reveal"><h2 data-i="feelH">What are you <em>feeling?</em></h2></div>
+<p class="sec-sub reveal" data-i="feelSub">Pick a feeling. There's a song that says it out loud.</p>
+<div class="feel-list reveal" id="emoChips"></div>
+<div class="feel-panel reveal" id="emoPanel"></div>
+</div>
+</section>
+
+<section class="rule">
+<div class="wrap">
+<div class="shop-head reveal">
+<div class="sec-head" style="margin:0"><h2 data-i="shopH">The <em>shop</em></h2></div>
+<span class="stamp" data-i="shopStamp">Temporarily closed</span>
+</div>
+<p class="sec-sub reveal" style="margin-top:14px" data-i="shopSub">Shirts from the songs. Have a look — the doors open soon.</p>
+<div class="prod-grid" id="homeProds"></div>
+<p class="reveal" style="margin-top:36px"><a class="btn btn-line" href="#shop" data-i="shopBtn">Enter the shop</a></p>
+</div>
+</section>
+<section class="rule">
+<div class="wrap">
+<div class="sec-head reveal"><h2 data-i="barH">The Texas <em>bar</em></h2><span class="hand" data-i="barNote">come in, sit down</span></div>
+<p class="sec-sub reveal" data-i="barSub">Ethan on stage playing Wildflowers &amp; Radio — someone up front, seen from behind, just listening. And a secret hiding in the speaker stack.</p>
+<div class="bar-frame reveal" id="barFrame">
+<img class="bar-bg" src="arquivo05.webp" alt="Painted Texas bar at night: Ethan playing guitar on a wooden stage beside a speaker stack, a window onto distant pine trees and the moon, string lights, people listening in the back, and in the foreground the back of a man's head and shoulders, watching the show">
+<div class="bar-window" aria-hidden="true">
+<img class="bar-tree t1" src="arquivo06.webp" alt="">
+<img class="bar-tree t2" src="arquivo07.webp" alt="">
+<img class="bar-tree t3" src="arquivo08.webp" alt="">
+<span class="bar-wind w1"></span><span class="bar-wind w2"></span>
+</div>
+<div class="bar-contact" style="left:49.6%;top:63.6%;width:9.6%;height:3.4%" aria-hidden="true"></div>
+<div class="bar-contact" style="left:60%;top:63.6%;width:9.2%;height:3.4%" aria-hidden="true"></div>
+<img class="bar-patron p-woman" src="arquivo09.webp" alt="" aria-hidden="true">
+<img class="bar-patron p-sleep" src="arquivo10.webp" alt="" aria-hidden="true">
+<div class="bar-contact" style="left:88.8%;top:79.6%;width:9.4%;height:3.6%" aria-hidden="true"></div>
+<img class="bar-patron p-man" src="arquivo11.webp" alt="" aria-hidden="true">
+<div class="bar-ethan-shadow" aria-hidden="true"></div>
+<div class="bar-ethan" aria-hidden="true">
+<img src="arquivo12.webp" alt="">
+<img class="mouth mouth-half" src="arquivo13.webp" alt="">
+<img class="mouth mouth-open" src="arquivo14.webp" alt="">
+</div>
+<button class="speaker-hot" id="speakerHot" aria-expanded="false" aria-label="Bar speaker: press to reveal the instrument secret">
+<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polygon points="13,1 79,1 82,37 85,39 85,78 96,80 96,99 4,99 4,80 8,78 8,39 11,37"/></svg>
+</button>
+<span class="bar-notes" aria-hidden="true"><i class="n1">♪</i><i class="n2">♫</i><i class="n3">♪</i></span>
+<img class="bar-listener" src="arquivo15.webp" alt="" aria-hidden="true">
+<span class="speaker-tag hand" aria-hidden="true" data-i="speakerTag">press the speaker…</span>
+</div>
+<div class="bar-controls">
+<button class="btn btn-ink" id="barPlay"><svg viewBox="0 0 24 24" fill="currentColor" id="barPlayIcon"><path d="M8 5v14l11-7z"/></svg><span id="barPlayLabel">Play at the bar</span></button>
+<p class="bar-now" data-i="barNow">on stage: <b>Wildflowers &amp; Radio</b> · 3:04</p>
+<button class="hand secret-btn" id="secretBtn" aria-expanded="false">the speaker's secret</button>
+</div>
+<div class="stems" id="stemsPanel"><div class="stems-inner">
+<h3 data-i="stemsH">Separate the instruments</h3>
+<p class="stems-sub" data-i="stemsSub">Take each instrument out and bring it back whenever you like. Mute the guitar, let the song roll, bring it back — it returns at the exact same point. Nothing leaves the rhythm.</p>
+<div class="stem-row" id="stemRow"></div>
+<p class="stems-note" data-i="stemsNote">The instruments were separated from the finished recording, so a little of one may bleed into another — that's the charm of opening the speaker.</p>
+</div></div>
+</div>
+</section>
+</div>
+
+<div class="view" id="view-about">
+<div class="page wrap">
+<div class="sec-head"><h2>Ethan <em>Noãn</em></h2><span class="hand" data-i="aboutPageNote">indie folk, no costume</span></div>
+<p class="sec-sub" data-i="aboutPageSub">A young voice with a Texas drawl, a guitar, and the nerve to say exactly what he feels.</p>
+<div class="about-grid">
+<figure class="film"><img src="arquivo16.webp" alt="Ethan Noãn sitting on a fallen tree in the woods at golden hour, guitar in his lap"></figure>
+<div class="about-txt">
+<p data-i="aboutPageP1">His songs are about small things that weigh a lot: <strong>a call that never gets made</strong>, a table where nobody should be missing, a little cabin lit up in the middle of the rain.</p>
+<p data-i="aboutPageP2">In <strong>SHIPWRECK</strong> he goes under inside his own mind, torn between calling her and letting the story die. In <strong>WEATHER</strong> he finds peace in someone who becomes the calm centre of his world. In <strong>THE TABLE</strong> he dreams of stability for his family. And in <strong>Knife with a Safe Side</strong> he learns that sometimes alone means mercy.</p>
+<span class="hand" data-i="aboutPageNote2">— every room gets smaller… so he writes his way out.</span>
+<div class="hero-cta">
+<button class="btn btn-ink" data-yt="weather"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><span data-i="aboutPlay">Play WEATHER</span></button>
+<a class="btn btn-line" href="#contact" data-i="aboutContact">Find Ethan online</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="view" id="view-music">
+<div class="page wrap">
+<div class="sec-head"><h2 data-i="musicH">The <em>songs</em></h2><span class="hand" data-i="musicNote">turn it up a little</span></div>
+<p class="sec-sub" data-i="musicSub">SHIPWRECK's lyric video lives on YouTube; the songs themselves play right here, in the player that follows you around.</p>
+
+<div id="allSongs"></div>
+</div>
+</div>
+
+<div class="view" id="view-shop">
+<div class="page wrap">
+<div class="shop-head">
+<div class="sec-head" style="margin:0"><h2 data-i="shopH2">Shirts from <em>the songs</em></h2></div>
+<span class="stamp" data-i="shopStamp2">Temporarily closed</span>
+</div>
+<p class="sec-sub" style="margin-top:14px" data-i="shopPageSub">Each piece comes from a song. The shop opens soon — for now, get to know them.</p>
+<div class="prod-grid" id="shopProds"></div>
+</div>
+</div>
+
+<div class="view" id="view-product">
+<div class="page wrap">
+<a class="back" href="#shop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span data-i="backShop">Back to the shop</span></a>
+<div class="prod-page" id="prodPage"></div>
+</div>
+</div>
+
+<div class="view" id="view-contact">
+<div class="page wrap">
+<div class="sec-head"><h2 data-i="contactH">Where to <em>find him</em></h2></div>
+<p class="sec-sub" data-i="contactSub">Videos, fragments, and the next songs — straight from Ethan.</p>
+<div class="socials" id="socials"></div>
+</div>
+</div>
+</main>
+<footer>
+<div class="wrap foot">
+<span class="big">Ethan <em>Noãn</em></span>
+<p data-i="footP">SHIPWRECK, WEATHER &amp; Knife with a Safe Side — playing here and on YouTube.</p>
+</div>
+</footer>
+
+<div class="radio" id="radio" aria-label="Player">
+<div class="radio-head" id="radioHead">
+<img id="radioCover" src="arquivo17.jpg" alt="">
+<span class="t"><b id="radioTitle">Wildflowers &amp; Radio</b><span>Ethan Noãn</span></span>
+<span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+<button class="minbtn" id="minBtn" aria-label="Minimize player"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M5 12h14"/></svg></button>
+</div>
+<div class="progress" id="progress"><div class="bar"><div class="fill" id="fill"></div></div></div>
+<div class="times"><span id="tCur">0:00</span><span id="tDur">3:04</span></div>
+<div class="controls">
+<button id="prevBtn" aria-label="Previous song"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg></button>
+<button class="main" id="mainBtn" aria-label="Play or pause"><svg viewBox="0 0 24 24" fill="currentColor" id="mainIcon"><path d="M8 5v14l11-7z"/></svg></button>
+<button id="nextBtn" aria-label="Next song"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 5h2v14h-2zM4 5v14l11-7z"/></svg></button>
+</div>
+<div class="radio-tracks" id="radioTracks"></div>
+</div>
+<button class="mini" id="miniBtn" aria-label="Open player">
+<span class="eq" id="miniEq" style="display:none"><i></i><i></i><i></i><i></i></span>
+<span class="mini-play" id="miniPlay"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+</button>
+
+<div class="yt-mini" id="ytMini" role="dialog" aria-label="YouTube">
+<div class="yt-bar"><span class="t" id="ytMiniTitle"></span><span class="where">YouTube</span>
+<button class="minbtn" id="ytMiniClose" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+<div class="yt-screen" id="ytScreen"></div>
+</div>
+<audio id="audio" preload="metadata"></audio>
+<script>
+var YT_VIDEO="https://www.youtube.com/watch?v=StJuaN0AQMI";
+var YT_EMBED="https://www.youtube-nocookie.com/embed/StJuaN0AQMI?rel=0&autoplay=1";
+var YT_CHANNEL="https://www.youtube.com/@ethanno%C3%A3n";
+var IG="https://www.instagram.com/ethannoan_";
+var TT="https://www.tiktok.com/@ethanwalkerfolk";
+var lang="en";
+var I={
+en:{navHome:"Home",navAbout:"About",navMusic:"Music",navShop:"Shop",navContact:"Contact",
+heroWhere:'Indie folk · <b>Texas voice</b>',heroLead:"Songs about a mind going under, a table where nobody's missing, and the quiet of being someone's calm centre.",
+heroNote:"— press play, stay a while",heroPlay:"Play SHIPWRECK",heroAll:"All the songs",
+songsH:"The <em>songs</em>",songsNote:"in the order they found me",songsSub:"Three of them play right here. The rest are on their way — follow the channel so you don't miss them.",
+aboutH:"About <em>Ethan</em>",aboutP1:"Ethan Noãn is an <strong>indie folk</strong> singer. He writes his own songs and posts new music every week.",
+aboutP2:"You can listen to the songs here on the site and on YouTube.",
+aboutNote:"— new song every week",aboutBtn:"More about Ethan",
+feelH:"What are you <em>feeling?</em>",feelSub:"Pick a feeling. There's a song that says it out loud.",
+shopH:"The <em>shop</em>",shopStamp:"Temporarily closed",shopSub:"Shirts from the songs. Have a look — the doors open soon.",shopBtn:"Enter the shop",
+aboutPageNote:"indie folk, no costume",aboutPageSub:"A young voice with a Texas drawl, a guitar, and the nerve to say exactly what he feels.",
+aboutPageP1:"His songs are about small things that weigh a lot: <strong>a call that never gets made</strong>, a table where nobody should be missing, a little cabin lit up in the middle of the rain.",
+aboutPageP2:"In <strong>SHIPWRECK</strong> he goes under inside his own mind, torn between calling her and letting the story die. In <strong>WEATHER</strong> he finds peace in someone who becomes the calm centre of his world. In <strong>THE TABLE</strong> he dreams of stability for his family. And in <strong>Knife with a Safe Side</strong> he learns that sometimes alone means mercy.",
+aboutPageNote2:"— every room gets smaller… so he writes his way out.",aboutPlay:"Play WEATHER",aboutContact:"Find Ethan online",
+musicH:"The <em>songs</em>",musicNote:"turn it up a little",musicSub:"SHIPWRECK's lyric video lives on YouTube; the songs themselves play right here, in the player that follows you around.",
+shopH2:"Shirts from <em>the songs</em>",shopStamp2:"Temporarily closed",shopPageSub:"Each piece comes from a song. The shop opens soon — for now, get to know them.",
+backShop:"Back to the shop",contactH:"Where to <em>find him</em>",contactSub:"Videos, fragments, and the next songs — straight from Ethan.",
+footP:"SHIPWRECK, WEATHER & Knife with a Safe Side — playing here and on YouTube.",
+play:"Play",pause:"Pause",comingSoon:"Coming soon",onChannel:"Follow on YouTube",watchYT:"Watch the lyric video on YouTube",
+lyricVideo:"Lyric video · YouTube",featureLyric:'“I\'m a <b>shipwreck</b> in my own mind…”',
+featureP:"The lyric video is on YouTube. The song itself plays here — and in the little player you can drag anywhere on the screen.",
+size:"Size",priceSoon:"Price soon",shopClosedT:"The shop is temporarily closed.",
+shopClosedP:"This piece isn't for sale yet — its page is ready for opening day. Follow along on Instagram and TikTok to know when the doors open.",
+tellIG:"Follow on Instagram",seeOthers:"See the other shirts",viewPiece:"See",nowPlaying:"Now playing"},
+pt:{navHome:"Início",navAbout:"Sobre",navMusic:"Músicas",navShop:"Loja",navContact:"Contato",
+heroWhere:'Indie folk · <b>voz do Texas</b>',heroLead:"Canções sobre uma mente naufragando, uma mesa onde ninguém falta e a paz de ser o centro calmo de alguém.",
+heroNote:"— aperta o play, fica um pouco",heroPlay:"Ouvir SHIPWRECK",heroAll:"Todas as músicas",
+songsH:"As <em>músicas</em>",songsNote:"na ordem em que me encontraram",songsSub:"Três delas tocam aqui mesmo. As outras estão a caminho — segue o canal pra não perder.",
+aboutH:"Sobre o <em>Ethan</em>",aboutP1:"Ethan Noãn é um cantor de <strong>indie folk</strong>. Ele escreve as próprias músicas e posta música nova toda semana.",
+aboutP2:"Dá pra ouvir as músicas aqui no site e no YouTube.",
+aboutNote:"— música nova toda semana",aboutBtn:"Mais sobre o Ethan",
+feelH:"O que você está <em>sentindo?</em>",feelSub:"Escolhe um sentimento. Tem uma música que fala ele em voz alta.",
+shopH:"A <em>loja</em>",shopStamp:"Temporariamente fechada",shopSub:"Camisas das canções. Dá uma olhada — as portas abrem em breve.",shopBtn:"Entrar na loja",
+aboutPageNote:"indie folk, sem figurino",aboutPageSub:"Voz jovem com sotaque do Texas, um violão e a coragem de dizer exatamente o que sente.",
+aboutPageP1:"As músicas dele falam de coisas pequenas que pesam muito: <strong>uma ligação que nunca se faz</strong>, uma mesa onde ninguém deveria faltar, uma cabaninha acesa no meio da chuva.",
+aboutPageP2:"Em <strong>SHIPWRECK</strong>, ele naufraga na própria mente, dividido entre ligar pra ela e deixar a história morrer. Em <strong>WEATHER</strong>, encontra paz em alguém que vira o centro calmo do mundo. Em <strong>THE TABLE</strong>, sonha com estabilidade pra família. E em <strong>Knife with a Safe Side</strong>, aprende que às vezes sozinho é sinônimo de paz.",
+aboutPageNote2:"— cada quarto fica menor… então ele escreve a saída.",aboutPlay:"Ouvir WEATHER",aboutContact:"Encontrar o Ethan",
+musicH:"As <em>músicas</em>",musicNote:"aumenta um pouquinho",musicSub:"O lyric video de SHIPWRECK mora no YouTube; as músicas tocam aqui mesmo, no player que te acompanha pela tela.",
+shopH2:"Camisas das <em>canções</em>",shopStamp2:"Temporariamente fechada",shopPageSub:"Cada peça nasce de uma música. A loja abre em breve — por enquanto, conhece cada uma.",
+backShop:"Voltar pra loja",contactH:"Onde <em>encontrar ele</em>",contactSub:"Vídeos, fragmentos e as próximas canções — direto do Ethan.",
+footP:"SHIPWRECK, WEATHER e Knife with a Safe Side — tocando aqui e no YouTube.",
+play:"Tocar",pause:"Pausar",comingSoon:"Em breve",onChannel:"Seguir no YouTube",watchYT:"Ver o lyric video no YouTube",
+lyricVideo:"Lyric video · YouTube",featureLyric:'“I\'m a <b>shipwreck</b> in my own mind…”',
+featureP:"O lyric video está no YouTube. A música toca aqui — e no playerzinho que você pode arrastar pra qualquer canto da tela.",
+size:"Tamanho",priceSoon:"Preço em breve",shopClosedT:"A loja está temporariamente fechada.",
+shopClosedP:"Esta peça ainda não está à venda — a página já está pronta pra abertura. Acompanha no Instagram e no TikTok pra saber quando abrir.",
+tellIG:"Seguir no Instagram",seeOthers:"Ver as outras camisas",viewPiece:"Ver",nowPlaying:"Tocando agora"},
+es:{navHome:"Inicio",navAbout:"Sobre",navMusic:"Música",navShop:"Tienda",navContact:"Contacto",
+heroWhere:'Indie folk · <b>voz de Texas</b>',heroLead:"Canciones sobre una mente que se hunde, una mesa donde nadie falta y la calma de ser el centro tranquilo de alguien.",
+heroNote:"— dale play, quédate un rato",heroPlay:"Escuchar SHIPWRECK",heroAll:"Todas las canciones",
+songsH:"Las <em>canciones</em>",songsNote:"en el orden en que me encontraron",songsSub:"Tres suenan aquí mismo. Las demás vienen en camino — sigue el canal para no perdértelas.",
+aboutH:"Sobre <em>Ethan</em>",aboutP1:"Ethan Noãn es un cantante de <strong>indie folk</strong>. Escribe sus propias canciones y publica música nueva cada semana.",
+aboutP2:"Puedes escuchar las canciones aquí en el sitio y en YouTube.",
+aboutNote:"— música nueva cada semana",aboutBtn:"Más sobre Ethan",
+feelH:"¿Qué estás <em>sintiendo?</em>",feelSub:"Elige un sentimiento. Hay una canción que lo dice en voz alta.",
+shopH:"La <em>tienda</em>",shopStamp:"Cerrada temporalmente",shopSub:"Camisetas de las canciones. Échales un vistazo: las puertas abren pronto.",shopBtn:"Entrar a la tienda",
+aboutPageNote:"indie folk, sin disfraz",aboutPageSub:"Una voz joven con acento de Texas, una guitarra y el valor de decir exactamente lo que siente.",
+aboutPageP1:"Sus canciones hablan de cosas pequeñas que pesan mucho: <strong>una llamada que nunca se hace</strong>, una mesa donde nadie debería faltar, una cabañita encendida en medio de la lluvia.",
+aboutPageP2:"En <strong>SHIPWRECK</strong> se hunde en su propia mente, entre llamarla y dejar morir la historia. En <strong>WEATHER</strong> encuentra paz en alguien que se vuelve el centro calmo de su mundo. En <strong>THE TABLE</strong> sueña con estabilidad para su familia. Y en <strong>Knife with a Safe Side</strong> aprende que a veces estar solo es misericordia.",
+aboutPageNote2:"— cada cuarto se hace más pequeño… así que escribe la salida.",aboutPlay:"Escuchar WEATHER",aboutContact:"Encontrar a Ethan",
+musicH:"Las <em>canciones</em>",musicNote:"súbele un poco",musicSub:"El lyric video de SHIPWRECK vive en YouTube; las canciones suenan aquí, en el reproductor que te sigue por la pantalla.",
+shopH2:"Camisetas de <em>las canciones</em>",shopStamp2:"Cerrada temporalmente",shopPageSub:"Cada pieza nace de una canción. La tienda abre pronto; por ahora, conócelas.",
+backShop:"Volver a la tienda",contactH:"Dónde <em>encontrarlo</em>",contactSub:"Videos, fragmentos y las próximas canciones, directo de Ethan.",
+footP:"SHIPWRECK, WEATHER y Knife with a Safe Side — sonando aquí y en YouTube.",
+play:"Reproducir",pause:"Pausar",comingSoon:"Pronto",onChannel:"Seguir en YouTube",watchYT:"Ver el lyric video en YouTube",
+lyricVideo:"Lyric video · YouTube",featureLyric:'“I\'m a <b>shipwreck</b> in my own mind…”',
+featureP:"El lyric video está en YouTube. La canción suena aquí, y en el reproductor pequeño que puedes arrastrar a cualquier rincón de la pantalla.",
+size:"Talla",priceSoon:"Precio pronto",shopClosedT:"La tienda está cerrada temporalmente.",
+shopClosedP:"Esta pieza aún no está a la venta; su página ya está lista para la apertura. Síguenos en Instagram y TikTok para saber cuándo abre.",
+tellIG:"Seguir en Instagram",seeOthers:"Ver las otras camisetas",viewPiece:"Ver",nowPlaying:"Sonando ahora"},
+fr:{navHome:"Accueil",navAbout:"À propos",navMusic:"Musique",navShop:"Boutique",navContact:"Contact",
+heroWhere:'Indie folk · <b>voix du Texas</b>',heroLead:"Des chansons sur un esprit qui sombre, une table où personne ne manque, et le calme d'être le centre tranquille de quelqu'un.",
+heroNote:"— appuie sur play, reste un moment",heroPlay:"Écouter SHIPWRECK",heroAll:"Toutes les chansons",
+songsH:"Les <em>chansons</em>",songsNote:"dans l'ordre où elles m'ont trouvé",songsSub:"Trois d'entre elles jouent ici même. Les autres arrivent — suis la chaîne pour ne pas les manquer.",
+aboutH:"À propos d'<em>Ethan</em>",aboutP1:"Ethan Noãn est un chanteur <strong>indie folk</strong>. Il écrit ses propres chansons et publie une nouvelle chanson chaque semaine.",
+aboutP2:"Tu peux écouter les chansons ici, sur le site, et sur YouTube.",
+aboutNote:"— une nouvelle chanson chaque semaine",aboutBtn:"Plus sur Ethan",
+feelH:"Qu'est-ce que tu <em>ressens ?</em>",feelSub:"Choisis un sentiment. Il y a une chanson qui le dit tout haut.",
+shopH:"La <em>boutique</em>",shopStamp:"Fermée temporairement",shopSub:"Des t-shirts tirés des chansons. Jette un œil — les portes ouvrent bientôt.",shopBtn:"Entrer dans la boutique",
+aboutPageNote:"indie folk, sans costume",aboutPageSub:"Une voix jeune à l'accent du Texas, une guitare, et le courage de dire exactement ce qu'il ressent.",
+aboutPageP1:"Ses chansons parlent de petites choses qui pèsent lourd : <strong>un appel qu'on ne passe jamais</strong>, une table où personne ne devrait manquer, une cabane allumée au milieu de la pluie.",
+aboutPageP2:"Dans <strong>SHIPWRECK</strong>, il sombre dans son propre esprit, partagé entre l'appeler et laisser l'histoire mourir. Dans <strong>WEATHER</strong>, il trouve la paix auprès de quelqu'un devenu le centre calme de son monde. Dans <strong>THE TABLE</strong>, il rêve de stabilité pour sa famille. Et dans <strong>Knife with a Safe Side</strong>, il apprend que parfois, seul rime avec paix.",
+aboutPageNote2:"— chaque pièce rétrécit… alors il écrit la sortie.",aboutPlay:"Écouter WEATHER",aboutContact:"Trouver Ethan",
+musicH:"Les <em>chansons</em>",musicNote:"monte un peu le son",musicSub:"Le lyric video de SHIPWRECK vit sur YouTube ; les chansons jouent ici, dans le lecteur qui te suit sur l'écran.",
+shopH2:"T-shirts des <em>chansons</em>",shopStamp2:"Fermée temporairement",shopPageSub:"Chaque pièce naît d'une chanson. La boutique ouvre bientôt — en attendant, découvre-les.",
+backShop:"Retour à la boutique",contactH:"Où le <em>trouver</em>",contactSub:"Vidéos, fragments et prochaines chansons — directement d'Ethan.",
+footP:"SHIPWRECK, WEATHER et Knife with a Safe Side — à écouter ici et sur YouTube.",
+play:"Lire",pause:"Pause",comingSoon:"Bientôt",onChannel:"Suivre sur YouTube",watchYT:"Voir le lyric video sur YouTube",
+lyricVideo:"Lyric video · YouTube",featureLyric:'« I\'m a <b>shipwreck</b> in my own mind… »',
+featureP:"Le lyric video est sur YouTube. La chanson joue ici — et dans le petit lecteur que tu peux déplacer partout sur l'écran.",
+size:"Taille",priceSoon:"Prix bientôt",shopClosedT:"La boutique est fermée temporairement.",
+shopClosedP:"Cette pièce n'est pas encore en vente — sa page est prête pour l'ouverture. Suis-nous sur Instagram et TikTok pour savoir quand ça ouvre.",
+tellIG:"Suivre sur Instagram",seeOthers:"Voir les autres t-shirts",viewPiece:"Voir",nowPlaying:"En lecture"}
+};
+Object.assign(I.en,{"songsSub": "Wildflowers &amp; Radio plays right here. The others open in a little YouTube screen — press play and watch without leaving the page.", "musicSub": "Wildflowers &amp; Radio plays right here; the other songs open in a little YouTube screen.", "footP": "Wildflowers &amp; Radio playing here — the rest on YouTube.", "shopStamp": "Under maintenance", "shopStamp2": "Under maintenance", "shopSub": "Real pieces, worn by real models — fabric, fit and details on every page. The shop is under maintenance, so nothing is for sale yet.", "shopPageSub": "Shirts and caps, each one with its fabric and details. Under maintenance for now — have a look, the doors open soon.", "shopClosedT": "The shop is under maintenance.", "shopClosedP": "This piece isn't for sale yet — its page is ready for opening day. Follow along on Instagram and TikTok to know when the doors open.", "onYT": "YouTube", "ytSoon": "YouTube soon", "sunH": "Golden hour, <em>one guitar</em>", "sunNote": "scroll slow — the sun follows your screen", "sunSub": "Ethan playing on loop while the day ends. The sun only moves when you do: scroll down and night falls, scroll back and it rises again.", "sunCapA": "he plays. the sun goes down.", "sunCapB": "now scroll back — it rises again.", "barH": "The Texas <em>bar</em>", "barNote": "come in, sit down", "barSub": "Ethan on stage playing Wildflowers &amp; Radio, someone up front just listening — and a secret hiding in the speaker stack.", "barPlayT": "Play at the bar", "barPauseT": "Pause the show", "barNow": "on stage: <b>Wildflowers &amp; Radio</b> · 3:04", "secretOpen": "the speaker's secret", "secretClose": "close the speaker", "speakerTag": "press the speaker…", "speakerAria": "Bar speaker: press to reveal the instrument secret", "stemsH": "Separate the instruments", "stemsSub": "Take each instrument out and bring it back whenever you like. Mute the guitar, let the song roll, bring it back — it returns at the exact same point. Nothing leaves the rhythm.", "stemsNote": "The instruments were separated from the finished recording, so a little of one may bleed into another — that's the charm of opening the speaker.", "stemOn": "in the song", "stemOff": "muted · waiting", "stemVoice": "Voice", "stemVoiceD": "the voice, on its own", "stemGuitar": "Guitar", "stemGuitarD": "string by string", "stemOther": "Other", "stemOtherD": "the rest of the soundscape", "stemBass": "Bass", "stemBassD": "the low end holding the road", "stemDrums": "Drums", "stemDrumsD": "the pickup's pulse", "ytSoonT": "not on YouTube yet", "ytSoonP": "{title} hasn't been published on the channel yet — that's why it doesn't play here. When it goes up, it will open in this same little screen.", "featureP": "The lyric video lives on YouTube — press play and it opens right here in a little screen, without leaving the page.", "materialLbl": "Fabric"});
+Object.assign(I.pt,{"songsSub": "Wildflowers &amp; Radio toca aqui mesmo. As outras abrem numa mini tela do YouTube — aperta o play e assiste sem sair da página.", "musicSub": "Wildflowers &amp; Radio toca aqui mesmo; as outras músicas abrem na mini tela do YouTube.", "footP": "Wildflowers &amp; Radio tocando aqui — o resto no YouTube.", "shopStamp": "Em manutenção", "shopStamp2": "Em manutenção", "shopSub": "Peças de verdade, em modelos vestindo — tecido, caimento e detalhes em cada página. A loja está em manutenção, então ainda não vende nada.", "shopPageSub": "Camisas e bonés, cada um com tecido e detalhes. Por enquanto em manutenção — dá uma olhada, as portas abrem em breve.", "shopClosedT": "A loja está em manutenção.", "shopClosedP": "Esta peça ainda não está à venda — a página já está pronta pra abertura. Acompanha no Instagram e no TikTok pra saber quando abrir.", "onYT": "YouTube", "ytSoon": "YouTube em breve", "sunH": "Fim de tarde, <em>um violão</em>", "sunNote": "desce devagar — o sol acompanha sua tela", "sunSub": "O Ethan tocando em loop enquanto o dia acaba. O sol só se mexe quando você mexe: desce a tela e anoitece, volta a tela e ele sobe de novo.", "sunCapA": "ele toca. o sol desce.", "sunCapB": "agora volta a tela — ele sobe de novo.", "barH": "O barzinho <em>do Texas</em>", "barNote": "entra, senta aí", "barSub": "Ethan no palco tocando Wildflowers &amp; Radio, um cara na frente só ouvindo — e um segredo escondido na caixa de som.", "barPlayT": "Tocar no bar", "barPauseT": "Pausar o show", "barNow": "no palco: <b>Wildflowers &amp; Radio</b> · 3:04", "secretOpen": "o segredo da caixa de som", "secretClose": "fecha a caixa de som", "speakerTag": "aperta a caixa de som…", "speakerAria": "Caixa de som do bar: apertar para revelar o segredo dos instrumentos", "stemsH": "Separa os instrumentos", "stemsSub": "Tira e põe cada instrumento quando quiser. Se mutar o violão e voltar depois, ele entra de novo no mesmo ponto da música — nada sai do ritmo.", "stemsNote": "Os instrumentos foram separados da gravação final, então um pouquinho de um pode vazar no outro — é o charme de abrir a caixa de som.", "stemOn": "na música", "stemOff": "mutado · esperando", "stemVoice": "Voz", "stemVoiceD": "a voz do Ethan, sozinha", "stemGuitar": "Violão", "stemGuitarD": "corda por corda", "stemOther": "Outros", "stemOtherD": "o resto da paisagem sonora", "stemBass": "Baixo", "stemBassD": "o grave que segura a estrada", "stemDrums": "Bateria", "stemDrumsD": "o pulso da caminhonete", "ytSoonT": "ainda não subiu pro YouTube", "ytSoonP": "{title} ainda não foi publicada no canal — por isso não toca aqui no site. Quando subir, abre nesta mesma mini tela.", "featureP": "O lyric video mora no YouTube — aperta o play e ele abre aqui mesmo, na mini tela, sem sair da página.", "materialLbl": "Tecido"});
+Object.assign(I.es,{"songsSub": "Wildflowers &amp; Radio suena aquí mismo. Las demás se abren en una mini pantalla de YouTube: dale play y mira sin salir de la página.", "musicSub": "Wildflowers &amp; Radio suena aquí mismo; las demás canciones se abren en la mini pantalla de YouTube.", "footP": "Wildflowers &amp; Radio sonando aquí; el resto, en YouTube.", "shopStamp": "En mantenimiento", "shopStamp2": "En mantenimiento", "shopSub": "Piezas de verdad, en modelos de verdad: tejido, corte y detalles en cada página. La tienda está en mantenimiento, así que aún no se vende nada.", "shopPageSub": "Camisetas y gorras, cada una con su tejido y detalles. En mantenimiento por ahora: échales un vistazo, las puertas abren pronto.", "shopClosedT": "La tienda está en mantenimiento.", "shopClosedP": "Esta pieza aún no está a la venta; su página ya está lista para la apertura. Síguenos en Instagram y TikTok para saber cuándo abre.", "onYT": "YouTube", "ytSoon": "YouTube pronto", "sunH": "Hora dorada, <em>una guitarra</em>", "sunNote": "baja despacio: el sol sigue tu pantalla", "sunSub": "Ethan tocando en bucle mientras termina el día. El sol solo se mueve cuando tú te mueves: baja y anochece, vuelve y amanece otra vez.", "sunCapA": "él toca. el sol baja.", "sunCapB": "ahora vuelve: sube otra vez.", "barH": "El bar <em>de Texas</em>", "barNote": "entra, siéntate", "barSub": "Ethan en el escenario tocando Wildflowers &amp; Radio, alguien al frente solo escuchando y un secreto escondido en el altavoz.", "barPlayT": "Tocar en el bar", "barPauseT": "Pausar el show", "barNow": "en el escenario: <b>Wildflowers &amp; Radio</b> · 3:04", "secretOpen": "el secreto del altavoz", "secretClose": "cierra el altavoz", "speakerTag": "toca el altavoz…", "speakerAria": "Altavoz del bar: toca para revelar el secreto de los instrumentos", "stemsH": "Separa los instrumentos", "stemsSub": "Quita y devuelve cada instrumento cuando quieras. Silencia la guitarra, deja que la canción siga y devuélvela: entra en el mismo punto. Nada se sale del ritmo.", "stemsNote": "Los instrumentos se separaron de la grabación final, así que un poco de uno puede filtrarse en otro: es el encanto de abrir el altavoz.", "stemOn": "en la canción", "stemOff": "silenciado · esperando", "stemVoice": "Voz", "stemVoiceD": "la voz, sola", "stemGuitar": "Guitarra", "stemGuitarD": "cuerda por cuerda", "stemOther": "Otros", "stemOtherD": "el resto del paisaje sonoro", "stemBass": "Bajo", "stemBassD": "el grave que sostiene la carretera", "stemDrums": "Batería", "stemDrumsD": "el pulso de la camioneta", "ytSoonT": "aún no está en YouTube", "ytSoonP": "{title} aún no se ha publicado en el canal; por eso no suena aquí. Cuando suba, se abrirá en esta misma mini pantalla.", "featureP": "El lyric video vive en YouTube: dale play y se abre aquí mismo, en la mini pantalla, sin salir de la página.", "materialLbl": "Tejido"});
+Object.assign(I.fr,{"songsSub": "Wildflowers &amp; Radio joue ici même. Les autres s'ouvrent dans un mini-écran YouTube : appuie sur play et regarde sans quitter la page.", "musicSub": "Wildflowers &amp; Radio joue ici même ; les autres chansons s'ouvrent dans le mini-écran YouTube.", "footP": "Wildflowers &amp; Radio ici — le reste sur YouTube.", "shopStamp": "En maintenance", "shopStamp2": "En maintenance", "shopSub": "De vraies pièces, portées par de vrais modèles — tissu, coupe et détails sur chaque page. La boutique est en maintenance, rien n'est encore en vente.", "shopPageSub": "T-shirts et casquettes, chacun avec son tissu et ses détails. En maintenance pour l'instant — jette un œil, les portes ouvrent bientôt.", "shopClosedT": "La boutique est en maintenance.", "shopClosedP": "Cette pièce n'est pas encore en vente — sa page est prête pour l'ouverture. Suis-nous sur Instagram et TikTok pour savoir quand ça ouvre.", "onYT": "YouTube", "ytSoon": "YouTube bientôt", "sunH": "Heure dorée, <em>une guitare</em>", "sunNote": "descends doucement — le soleil suit ton écran", "sunSub": "Ethan joue en boucle pendant que le jour se termine. Le soleil ne bouge que quand tu bouges : descends et la nuit tombe, remonte et il se lève à nouveau.", "sunCapA": "il joue. le soleil descend.", "sunCapB": "remonte — il se lève à nouveau.", "barH": "Le bar <em>du Texas</em>", "barNote": "entre, assieds-toi", "barSub": "Ethan sur scène avec Wildflowers &amp; Radio, quelqu'un devant qui écoute — et un secret caché dans l'enceinte.", "barPlayT": "Jouer au bar", "barPauseT": "Mettre en pause", "barNow": "sur scène : <b>Wildflowers &amp; Radio</b> · 3:04", "secretOpen": "le secret de l'enceinte", "secretClose": "ferme l'enceinte", "speakerTag": "touche l'enceinte…", "speakerAria": "Enceinte du bar : touche pour révéler le secret des instruments", "stemsH": "Sépare les instruments", "stemsSub": "Retire et remets chaque instrument quand tu veux. Coupe la guitare, laisse la chanson avancer, remets-la : elle revient exactement au même endroit. Rien ne sort du rythme.", "stemsNote": "Les instruments ont été séparés de l'enregistrement final, alors un peu de l'un peut déborder sur l'autre — c'est le charme d'ouvrir l'enceinte.", "stemOn": "dans la chanson", "stemOff": "coupé · en attente", "stemVoice": "Voix", "stemVoiceD": "la voix, toute seule", "stemGuitar": "Guitare", "stemGuitarD": "corde par corde", "stemOther": "Autres", "stemOtherD": "le reste du paysage sonore", "stemBass": "Basse", "stemBassD": "le grave qui tient la route", "stemDrums": "Batterie", "stemDrumsD": "le pouls du pick-up", "ytSoonT": "pas encore sur YouTube", "ytSoonP": "{title} n'a pas encore été publiée sur la chaîne — c'est pour ça qu'elle ne joue pas ici. Quand elle sortira, elle s'ouvrira dans ce même mini-écran.", "featureP": "Le lyric video vit sur YouTube — appuie sur play et il s'ouvre ici même, dans le mini-écran, sans quitter la page.", "materialLbl": "Tissu"});
+Object.assign(I.en,{"barSub":"Ethan on stage playing Wildflowers &amp; Radio, someone up front, seen from behind, just listening — and a secret hiding in the speaker stack."});
+Object.assign(I.pt,{"barSub":"Ethan no palco tocando Wildflowers &amp; Radio, um cara na frente, de costas, só ouvindo — e um segredo escondido na caixa de som."});
+Object.assign(I.es,{"barSub":"Ethan en el escenario con Wildflowers &amp; Radio, alguien al frente, de espaldas, solo escuchando y un secreto escondido en el altavoz."});
+Object.assign(I.fr,{"barSub":"Ethan sur scène avec Wildflowers &amp; Radio, quelqu'un devant, de dos, qui écoute — et un secret caché dans l'enceinte."});
+Object.assign(I.en,{"studioH":"In the studio, <em>just the voice</em>","studioNote":"just him and the mic","fabricDetails":"Fabric &amp; details","oneSize":"One size","photoOf":"Photo"});
+Object.assign(I.pt,{"studioH":"No estúdio, <em>só a voz</em>","studioNote":"só ele e o microfone","fabricDetails":"Tecido e detalhes","oneSize":"Tamanho único","photoOf":"Foto"});
+Object.assign(I.es,{"studioH":"En el estudio, <em>solo la voz</em>","studioNote":"solo él y el micrófono","fabricDetails":"Tejido y detalles","oneSize":"Talla única","photoOf":"Foto"});
+Object.assign(I.fr,{"studioH":"En studio, <em>juste la voix</em>","studioNote":"juste lui et le micro","fabricDetails":"Tissu et détails","oneSize":"Taille unique","photoOf":"Photo"});
+var SONGS=[
+{id:"wildflowers",title:"Wildflowers & Radio",audio:"arquivo18.mp3",cover:"arquivo17.jpg",dur:"3:04",
+feel:{en:"open road, windows down",pt:"estrada aberta, janela aberta",es:"carretera abierta",fr:"route ouverte"},
+desc:{en:"Wildflowers along the fence line, the radio on, and the sky changing colour. A song for driving with no hurry to arrive — because the road is home too.",
+pt:"Flores silvestres na beira da cerca, o rádio ligado e o céu mudando de cor. Uma canção pra dirigir sem pressa de chegar — porque a estrada também é casa.",
+es:"Flores silvestres junto a la cerca, la radio encendida y el cielo cambiando de color. Una canción para conducir sin prisa por llegar, porque la carretera también es casa.",
+fr:"Des fleurs sauvages le long de la clôture, la radio allumée et le ciel qui change de couleur. Une chanson pour rouler sans hâte d'arriver — parce que la route, c'est aussi la maison."}},
+{id:"shipwreck",title:"SHIPWRECK",audio:null,yt:true,cover:"arquivo19.webp",dur:"3:39",
+feel:{en:"sleepless, still here",pt:"noite sem dormir, ainda aqui",es:"sin dormir, todavía aquí",fr:"nuit blanche, toujours là"},
+desc:{en:"An unresolved ending and a wreck inside his own mind — torn between calling her and letting the story die for good.",
+pt:"Um término não resolvido e um naufrágio dentro da própria mente — dividido entre ligar pra ela e deixar a história morrer de vez.",
+es:"Un final sin resolver y un naufragio dentro de su propia mente: entre llamarla y dejar morir la historia para siempre.",
+fr:"Une fin sans réponse et un naufrage dans son propre esprit — partagé entre l'appeler et laisser l'histoire mourir pour de bon."}},
+{id:"weather",title:"WEATHER",audio:null,cover:"arquivo20.webp",dur:"2:27",
+feel:{en:"peace, belonging",pt:"paz, pertencimento",es:"paz, pertenencia",fr:"paix, appartenance"},
+desc:{en:"The rain falls all around, but not inside the circle. One person as the calm centre of the world.",
+pt:"A chuva cai em volta, mas não dentro do círculo. Uma pessoa como centro calmo do mundo.",
+es:"La lluvia cae alrededor, pero no dentro del círculo. Una persona como centro calmo del mundo.",
+fr:"La pluie tombe tout autour, mais pas dans le cercle. Une personne comme centre calme du monde."}},
+{id:"knife",title:"Knife with a Safe Side",audio:null,cover:"arquivo21.webp",dur:"3:30",
+feel:{en:"letting go",pt:"libertação",es:"soltar",fr:"lâcher prise"},
+desc:{en:"“You're a knife with a safe side, a knife with a blade — doesn't matter how I hold you, I get cut either way.” Alone starts to sound like mercy.",
+pt:"“You're a knife with a safe side, a knife with a blade — doesn't matter how I hold you, I get cut either way.” Sozinho começa a soar como paz.",
+es:"“You're a knife with a safe side, a knife with a blade — doesn't matter how I hold you, I get cut either way.” Estar solo empieza a sonar a misericordia.",
+fr:"« You're a knife with a safe side, a knife with a blade — doesn't matter how I hold you, I get cut either way. » Seul commence à rimer avec paix."}},
+{id:"table",title:"THE TABLE",audio:null,cover:"arquivo22.webp",dur:"",
+feel:{en:"hope, family",pt:"esperança, família",es:"esperanza, familia",fr:"espoir, famille"},
+desc:{en:"A poor kid wanting stability for his family: the simple dream of a table where nobody's missing.",
+pt:"Um rapaz pobre querendo estabilidade pra família: o sonho simples de uma mesa onde ninguém falta.",
+es:"Un chico pobre que quiere estabilidad para su familia: el sueño simple de una mesa donde nadie falta.",
+fr:"Un garçon pauvre qui veut de la stabilité pour sa famille : le rêve simple d'une table où personne ne manque."}},
+{id:"summer",title:"End Of Summer",audio:null,cover:null,dur:"",
+feel:{en:"end of a cycle",pt:"fim de um ciclo",es:"fin de un ciclo",fr:"fin d'un cycle"},
+desc:{en:"The single that opened the road — half scared, half gone, letting the road carry the weight.",
+pt:"O single que abriu o caminho — meio assustado, meio ido, deixando a estrada carregar o peso.",
+es:"El sencillo que abrió el camino: mitad asustado, mitad ido, dejando que la carretera cargue el peso.",
+fr:"Le single qui a ouvert la route — moitié effrayé, moitié parti, laissant la route porter le poids."}}
+];
+var PRODUCTS=[
+{id:"brown-linen-overshirt",img:"arquivo23.webp",cat:"Shirt + tee set",
+name:"Brown Linen Overshirt",short:"Open over a white tee — the small E sits on the left chest, nothing else shouting.",
+material:"100% washed European linen",sizes:["S","M","L","XL"],
+alt:"Model wearing a brown linen overshirt open over a white tee with a small E symbol on the chest",
+desc:"An open linen overshirt over a clean white tee. The small E sits on the left chest and nothing else shouts — made for long light and longer roads.",
+specs:[["Fabric","100% washed European linen, breathable and softer with every wash"],
+["Tee","Heavyweight 220 gsm organic cotton jersey, pre-shrunk"],
+["Logo","Small tonal embroidery on the left chest — sand curve, burnt-orange stroke"],
+["Fit","Relaxed camp collar, dropped shoulder, natural corozo buttons"],
+["Care","Machine wash cold, hang dry in the shade"]]},
+{id:"olive-brushstroke-tee",img:"arquivo24.webp",cat:"Heavyweight tee",
+name:"Olive Brushstroke Tee",short:"Deep olive, a hand-painted circle sweeping the hem, the E embroidered up top.",
+material:"240 gsm combed cotton",sizes:["S","M","L","XL"],
+alt:"Model wearing a heavyweight olive tee with the E symbol on the chest and a painted circle at the hem",
+desc:"A heavyweight olive tee with a hand-painted circle sweeping the hem. The E is embroidered up top, small and clean, the way a mark should be.",
+specs:[["Fabric","240 gsm combed cotton, garment-dyed for a faded olive tone"],
+["Print","Water-based ink brushstroke, cracks softly with age like an old poster"],
+["Logo","Embroidered E on the left chest, sand and burnt orange"],
+["Fit","Boxy body, ribbed collar that keeps its shape"],
+["Care","Wash inside out, cold, with similar colors"]]},
+{id:"sunset-road-tee",img:"arquivo25.webp",cat:"Washed graphic tee",
+name:"Sunset Road Tee",short:"A faded pickup under a desert sunset, printed soft like a shirt you already owned for years.",
+material:"220 gsm stone-washed cotton",sizes:["S","M","L","XL"],
+alt:"Model wearing a sand tee with a faded old pickup under a desert sunset",
+desc:"A faded pickup under a desert sunset, printed soft into stone-washed sand cotton — like a shirt you have already owned for years, from day one.",
+specs:[["Fabric","220 gsm cotton with a vintage stone wash, sand color"],
+["Print","Distressed discharge print — the truck lines stay, the ink melts into the fabric"],
+["Logo","E mark printed on the sleeve, sand and burnt orange"],
+["Fit","Oversized drop shoulder, longer body"],
+["Care","Machine wash cold, tumble low or hang dry"]]},
+{id:"austin-club-polo",img:"arquivo26.webp",cat:"Piqué polo",
+name:"Austin Club Polo",short:"Cream piqué, brown collar, script embroidery — Sunday clothes for a Saturday road.",
+material:"210 gsm cotton piqué",sizes:["S","M","L","XL"],
+alt:"Model wearing a cream polo with a brown collar, Austin script embroidery and the E symbol on the chest",
+desc:"Cream cotton piqué with a brown knitted collar and raised script embroidery. Sunday clothes for a Saturday road.",
+specs:[["Fabric","Breathable cotton piqué, 210 gsm, knitted collar and cuffs"],
+["Embroidery","Raised script stitching across the chest, tonal E on the left"],
+["Details","Two-button placket, side vents, striped sleeve bands"],
+["Fit","Regular through the body, clean enough to tuck in"],
+["Care","Wash cold with lights, reshape collar while damp"]]},
+{id:"black-e-cap",img:"arquivo27.webp",cat:"Cap",
+name:"Black E Cap",short:"Structured black twill, curved brim, the E stitched small and clean on the front.",
+material:"100% cotton twill",sizes:["One size"],
+alt:"Model wearing a black cap with the E symbol embroidered on the front, face in the shade of the brim",
+desc:"A structured black twill cap with a pre-curved brim. The E is stitched small and clean on the front — sand curve, burnt-orange middle stroke.",
+specs:[["Fabric","100% cotton twill, six-panel structured crown"],
+["Logo","Front embroidery — sand curve, burnt-orange middle stroke"],
+["Brim","Pre-curved, tonal stitching rows"],
+["Closure","Adjustable strap with metal slider, one size fits most"],
+["Care","Spot clean, reshape and air dry"]]},
+{id:"sand-e-cap",img:"arquivo28.webp",cat:"Cap",
+name:"Sand E Cap",short:"Washed sand canvas that looks broken-in from day one, same small E up front.",
+material:"Washed cotton canvas",sizes:["One size"],
+alt:"Model wearing a washed sand cap with the E symbol embroidered on the front, face in the shade of the brim",
+desc:"Washed sand canvas that looks broken-in from day one, with the same small E up front. The cap you end up living in.",
+specs:[["Fabric","Washed cotton canvas with a sun-faded sand tone"],
+["Logo","Front embroidery — sand curve, burnt-orange middle stroke"],
+["Brim","Pre-curved, softens and shapes to you"],
+["Closure","Adjustable strap with metal slider, one size fits most"],
+["Care","Spot clean, reshape and air dry"]]}
+];
+var PROD_I18N={
+"brown-linen-overshirt":{
+pt:{name:"Sobrecamisa de Linho Marrom",short:"Aberta sobre uma camiseta branca — o E pequeno no peito esquerdo, nada mais gritando.",material:"100% linho europeu lavado",desc:"Uma sobrecamisa de linho aberta sobre uma camiseta branca limpa. O E pequeno fica no peito esquerdo e nada mais grita — feita pra luz longa e estrada mais longa ainda.",specs:[["Tecido","100% linho europeu lavado, respirável e mais macio a cada lavagem"],["Camiseta","Malha de algodão orgânico pesada, 220 g/m², pré-encolhida"],["Logo","Bordado pequeno no peito esquerdo, tom sobre tom — curva areia, traço laranja queimado"],["Caimento","Gola cubana relaxada, ombro caído, botões naturais de corozo"],["Cuidado","Lavar na máquina a frio, secar pendurada na sombra"]]},
+es:{name:"Sobrecamisa de lino marrón",short:"Abierta sobre una camiseta blanca: la E pequeña en el pecho izquierdo, nada más gritando.",material:"100% lino europeo lavado",desc:"Una sobrecamisa de lino abierta sobre una camiseta blanca limpia. La E pequeña va en el pecho izquierdo y nada más grita: hecha para la luz larga y la carretera más larga todavía.",specs:[["Tejido","100% lino europeo lavado, transpirable y más suave con cada lavado"],["Camiseta","Punto de algodón orgánico pesado, 220 g/m², preencogido"],["Logo","Bordado pequeño en el pecho izquierdo, tono sobre tono: curva arena, trazo naranja quemado"],["Corte","Cuello cubano relajado, hombro caído, botones naturales de corozo"],["Cuidado","Lavar a máquina en frío, secar colgada a la sombra"]]},
+fr:{name:"Surchemise en lin marron",short:"Ouverte sur un t-shirt blanc — le petit E sur la poitrine gauche, rien d'autre qui crie.",material:"100% lin européen lavé",desc:"Une surchemise en lin ouverte sur un t-shirt blanc impeccable. Le petit E est sur la poitrine gauche et rien d'autre ne crie — faite pour les longues lumières et les routes encore plus longues.",specs:[["Tissu","100% lin européen lavé, respirant et plus doux à chaque lavage"],["T-shirt","Jersey de coton bio épais, 220 g/m², pré-rétréci"],["Logo","Petite broderie ton sur ton sur la poitrine gauche — courbe sable, trait orange brûlé"],["Coupe","Col cubain décontracté, épaule tombante, boutons naturels en corozo"],["Entretien","Lavage machine à froid, séchage sur cintre à l'ombre"]]}},
+"olive-brushstroke-tee":{
+pt:{name:"Camiseta Oliva Pincelada",short:"Oliva profundo, um círculo pintado à mão varrendo a barra, o E bordado em cima.",material:"Algodão penteado 240 g/m²",desc:"Uma camiseta oliva pesada com um círculo pintado à mão varrendo a barra. O E é bordado em cima, pequeno e limpo, do jeito que uma marca deve ser.",specs:[["Tecido","Algodão penteado 240 g/m², tingido na peça pra um oliva desbotado"],["Estampa","Pincelada em tinta à base de água, racha suave com o tempo como cartaz antigo"],["Logo","E bordado no peito esquerdo, areia e laranja queimado"],["Caimento","Corpo boxy, gola canelada que mantém a forma"],["Cuidado","Lavar do avesso, a frio, com cores parecidas"]]},
+es:{name:"Camiseta oliva pincelada",short:"Oliva profundo, un círculo pintado a mano barriendo el bajo, la E bordada arriba.",material:"Algodón peinado 240 g/m²",desc:"Una camiseta oliva pesada con un círculo pintado a mano barriendo el bajo. La E va bordada arriba, pequeña y limpia, como debe ser una marca.",specs:[["Tejido","Algodón peinado 240 g/m², teñido en prenda para un oliva desvaído"],["Estampado","Pincelada con tinta al agua, se agrieta suave con el tiempo como un cartel viejo"],["Logo","E bordada en el pecho izquierdo, arena y naranja quemado"],["Corte","Cuerpo boxy, cuello acanalado que mantiene la forma"],["Cuidado","Lavar del revés, en frío, con colores parecidos"]]},
+fr:{name:"T-shirt olive coup de pinceau",short:"Olive profond, un cercle peint à la main qui balaye l'ourlet, le E brodé en haut.",material:"Coton peigné 240 g/m²",desc:"Un t-shirt olive épais avec un cercle peint à la main qui balaye l'ourlet. Le E est brodé en haut, petit et net, comme une marque doit l'être.",specs:[["Tissu","Coton peigné 240 g/m², teint en pièce pour un olive délavé"],["Imprimé","Coup de pinceau à l'encre à l'eau, craquelle doucement avec le temps comme une vieille affiche"],["Logo","E brodé sur la poitrine gauche, sable et orange brûlé"],["Coupe","Corps boxy, col côtelé qui garde sa forme"],["Entretien","Laver à l'envers, à froid, avec des couleurs proches"]]}},
+"sunset-road-tee":{
+pt:{name:"Camiseta Estrada do Pôr do Sol",short:"Uma caminhonete desbotada sob um pôr do sol no deserto, estampa macia como camisa que você já tinha há anos.",material:"Algodão stone-washed 220 g/m²",desc:"Uma caminhonete desbotada sob um pôr do sol no deserto, estampada macia em algodão areia stone-washed — como uma camisa que você já tinha há anos, desde o primeiro dia.",specs:[["Tecido","Algodão 220 g/m² com lavagem stone vintage, cor areia"],["Estampa","Discharge desgastado — as linhas da caminhonete ficam, a tinta derrete no tecido"],["Logo","Marca E estampada na manga, areia e laranja queimado"],["Caimento","Oversized, ombro caído, corpo mais longo"],["Cuidado","Lavar na máquina a frio, secadora baixa ou pendurada"]]},
+es:{name:"Camiseta carretera del atardecer",short:"Una camioneta desvaída bajo un atardecer en el desierto, estampado suave como una camiseta que ya tenías hace años.",material:"Algodón stone-washed 220 g/m²",desc:"Una camioneta desvaída bajo un atardecer en el desierto, estampada suave sobre algodón arena stone-washed: como una camiseta que ya tenías hace años, desde el primer día.",specs:[["Tejido","Algodón 220 g/m² con lavado stone vintage, color arena"],["Estampado","Discharge desgastado: las líneas de la camioneta quedan, la tinta se funde en el tejido"],["Logo","Marca E estampada en la manga, arena y naranja quemado"],["Corte","Oversized, hombro caído, cuerpo más largo"],["Cuidado","Lavar a máquina en frío, secadora baja o colgada"]]},
+fr:{name:"T-shirt route du couchant",short:"Un pick-up délavé sous un couchant dans le désert, imprimé doux comme un t-shirt que tu avais déjà depuis des années.",material:"Coton stone-washed 220 g/m²",desc:"Un pick-up délavé sous un couchant dans le désert, imprimé en douceur sur coton sable stone-washed — comme un t-shirt que tu avais déjà depuis des années, dès le premier jour.",specs:[["Tissu","Coton 220 g/m² au lavage stone vintage, couleur sable"],["Imprimé","Discharge usé — les lignes du pick-up restent, l'encre fond dans le tissu"],["Logo","Marque E imprimée sur la manche, sable et orange brûlé"],["Coupe","Oversize, épaule tombante, corps plus long"],["Entretien","Lavage machine à froid, sèche-linge doux ou sur cintre"]]}},
+"austin-club-polo":{
+pt:{name:"Polo Austin Club",short:"Piquê creme, gola marrom, bordado em script — roupa de domingo pra estrada de sábado.",material:"Piquê de algodão 210 g/m²",desc:"Piquê de algodão creme com gola marrom tricotada e bordado em script em relevo. Roupa de domingo pra estrada de sábado.",specs:[["Tecido","Piquê de algodão respirável, 210 g/m², gola e punhos tricotados"],["Bordado","Script em relevo no peito, E tom sobre tom à esquerda"],["Detalhes","Carcelinha de dois botões, fendas laterais, listras nas mangas"],["Caimento","Regular no corpo, limpa o bastante pra usar por dentro"],["Cuidado","Lavar a frio com roupas claras, ajeitar a gola ainda úmida"]]},
+es:{name:"Polo Austin Club",short:"Piqué crema, cuello marrón, bordado en script: ropa de domingo para carretera de sábado.",material:"Piqué de algodón 210 g/m²",desc:"Piqué de algodón crema con cuello marrón tejido y bordado en script en relieve. Ropa de domingo para carretera de sábado.",specs:[["Tejido","Piqué de algodón transpirable, 210 g/m², cuello y puños tejidos"],["Bordado","Script en relieve en el pecho, E tono sobre tono a la izquierda"],["Detalles","Tapeta de dos botones, aberturas laterales, rayas en las mangas"],["Corte","Regular en el cuerpo, limpia para llevar por dentro"],["Cuidado","Lavar en frío con ropa clara, acomodar el cuello aún húmedo"]]},
+fr:{name:"Polo Austin Club",short:"Piqué crème, col marron, broderie script — tenue du dimanche pour route du samedi.",material:"Piqué de coton 210 g/m²",desc:"Piqué de coton crème, col marron tricoté et broderie script en relief. Tenue du dimanche pour route du samedi.",specs:[["Tissu","Piqué de coton respirant, 210 g/m², col et poignets tricotés"],["Broderie","Script en relief sur la poitrine, E ton sur ton à gauche"],["Détails","Patte deux boutons, fentes latérales, rayures aux manches"],["Coupe","Régulière au corps, assez nette pour rentrer dans le pantalon"],["Entretien","Laver à froid avec les clairs, remettre le col en forme encore humide"]]}},
+"black-e-cap":{
+pt:{name:"Boné Preto E",short:"Sarja preta estruturada, aba curvada, o E bordado pequeno e limpo na frente.",material:"100% sarja de algodão",desc:"Um boné de sarja preta estruturada com aba pré-curvada. O E é bordado pequeno e limpo na frente — curva areia, traço do meio laranja queimado.",specs:[["Tecido","100% sarja de algodão, copa estruturada de seis gomos"],["Logo","Bordado frontal — curva areia, traço do meio laranja queimado"],["Aba","Pré-curvada, costuras tom sobre tom"],["Fecho","Tira ajustável com regulador de metal, tamanho único"],["Cuidado","Limpar pontual, ajeitar o formato e secar ao ar"]]},
+es:{name:"Gorra negra E",short:"Sarga negra estructurada, visera curvada, la E bordada pequeña y limpia al frente.",material:"100% sarga de algodón",desc:"Una gorra de sarga negra estructurada con visera precurvada. La E va bordada pequeña y limpia al frente: curva arena, trazo central naranja quemado.",specs:[["Tejido","100% sarga de algodón, copa estructurada de seis paneles"],["Logo","Bordado frontal: curva arena, trazo central naranja quemado"],["Visera","Precurvada, costuras tono sobre tono"],["Cierre","Correa ajustable con regulador de metal, talla única"],["Cuidado","Limpiar por zonas, recuperar la forma y secar al aire"]]},
+fr:{name:"Casquette noire E",short:"Sergé noir structuré, visière courbée, le E brodé petit et net devant.",material:"100% sergé de coton",desc:"Une casquette en sergé noir structuré à visière pré-courbée. Le E est brodé petit et net devant — courbe sable, trait du milieu orange brûlé.",specs:[["Tissu","100% sergé de coton, calotte structurée six panneaux"],["Logo","Broderie frontale — courbe sable, trait du milieu orange brûlé"],["Visière","Pré-courbée, surpiqûres ton sur ton"],["Fermeture","Sangle réglable à boucle métal, taille unique"],["Entretien","Nettoyage local, remettre en forme et sécher à l'air"]]}},
+"sand-e-cap":{
+pt:{name:"Boné Areia E",short:"Lona areia lavada com cara de usada desde o primeiro dia, o mesmo E pequeno na frente.",material:"Lona de algodão lavada",desc:"Lona areia lavada com cara de usada desde o primeiro dia, com o mesmo E pequeno na frente. O boné que você acaba morando dentro.",specs:[["Tecido","Lona de algodão lavada, tom areia desbotado de sol"],["Logo","Bordado frontal — curva areia, traço do meio laranja queimado"],["Aba","Pré-curvada, amacia e pega o seu formato"],["Fecho","Tira ajustável com regulador de metal, tamanho único"],["Cuidado","Limpar pontual, ajeitar o formato e secar ao ar"]]},
+es:{name:"Gorra arena E",short:"Lona arena lavada con pinta de usada desde el primer día, la misma E pequeña al frente.",material:"Lona de algodón lavada",desc:"Lona arena lavada con pinta de usada desde el primer día, con la misma E pequeña al frente. La gorra en la que terminas viviendo.",specs:[["Tejido","Lona de algodón lavada, tono arena desvaído por el sol"],["Logo","Bordado frontal: curva arena, trazo central naranja quemado"],["Visera","Precurvada, se ablanda y toma tu forma"],["Cierre","Correa ajustable con regulador de metal, talla única"],["Cuidado","Limpiar por zonas, recuperar la forma y secar al aire"]]},
+fr:{name:"Casquette sable E",short:"Toile sable lavée, déjà patinée dès le premier jour, le même petit E devant.",material:"Toile de coton lavée",desc:"Toile sable lavée, déjà patinée dès le premier jour, avec le même petit E devant. La casquette dans laquelle tu finis par vivre.",specs:[["Tissu","Toile de coton lavée, ton sable délavé par le soleil"],["Logo","Broderie frontale — courbe sable, trait du milieu orange brûlé"],["Visière","Pré-courbée, s'assouplit et prend ta forme"],["Fermeture","Sangle réglable à boucle métal, taille unique"],["Entretien","Nettoyage local, remettre en forme et sécher à l'air"]]}}
+};
+PRODUCTS.forEach(function(p){p.i18n=PROD_I18N[p.id]||{};});
+var PROD_CAT={
+"brown-linen-overshirt":{pt:"Conjunto camisa + camiseta",es:"Conjunto camisa + camiseta",fr:"Ensemble chemise + t-shirt"},
+"olive-brushstroke-tee":{pt:"Camiseta pesada",es:"Camiseta pesada",fr:"T-shirt épais"},
+"sunset-road-tee":{pt:"Camiseta gráfica lavada",es:"Camiseta gráfica lavada",fr:"T-shirt graphique délavé"},
+"austin-club-polo":{pt:"Polo piquê",es:"Polo piqué",fr:"Polo piqué"},
+"black-e-cap":{pt:"Boné",es:"Gorra",fr:"Casquette"},
+"sand-e-cap":{pt:"Boné",es:"Gorra",fr:"Casquette"}};
+function pf(p,key){if(key==="cat"&&PROD_CAT[p.id]&&PROD_CAT[p.id][lang])return PROD_CAT[p.id][lang];
+var tr=p.i18n&&p.i18n[lang];return (tr&&tr[key])||p[key];}
+function prodImgs(p){var base=p.img.replace(/\.webp$/,"");return [p.img,base+"-2.webp",base+"-3.webp"];}
+var SOCIALS=[
+{name:"YouTube",handle:"@ethannoãn",url:YT_CHANNEL,icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3z" fill="currentColor" stroke="none"/></svg>'},
+{name:"Instagram",handle:"@ethannoan_",url:IG,icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.15" fill="currentColor" stroke="none"/></svg>'},
+{name:"TikTok",handle:"@ethanwalkerfolk",url:TT,icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 12.5a3.8 3.8 0 1 0 3.8 3.8V4.5c.6 2.6 2.5 4.4 5.2 4.7"/></svg>'}
+];
+var EMOS=[
+{label:{en:"sleepless night",pt:"noite sem dormir",es:"noche sin dormir",fr:"nuit blanche"},song:"shipwreck",icon:"night"},
+{label:{en:"peace",pt:"paz",es:"paz",fr:"paix"},song:"weather",icon:"peace"},
+{label:{en:"letting go",pt:"libertação",es:"soltar",fr:"lâcher prise"},song:"knife",icon:"feather"},
+{label:{en:"hope",pt:"esperança",es:"esperanza",fr:"espoir"},song:"table",icon:"candle"},
+{label:{en:"end of a cycle",pt:"fim de um ciclo",es:"fin de un ciclo",fr:"fin d'un cycle"},song:"summer",icon:"leaf"}
+];
+var EMO_ICONS={
+night:'<svg class="emo-ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="ic-moon" d="M26 7A16 16 0 1 0 26 37 15 15 0 0 1 26 7Z"/><path class="ic-star rust-f" d="M37 6.5 38.6 10.4 42.5 12 38.6 13.6 37 17.5 35.4 13.6 31.5 12 35.4 10.4Z"/><path class="ic-wave sky" d="M9 42.5q4.5-3.2 9 0t9 0t9 0"/></svg>',
+peace:'<svg class="emo-ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="ic-cloud" d="M15 30.5h18.5a6 6 0 0 0 .9-11.9A10.5 10.5 0 0 0 14.8 15.6 7.6 7.6 0 1 0 15 30.5Z"/><path class="ic-rain sky" d="M13.5 35.5l-1.8 4.5"/><path class="ic-rain r2 sky" d="M34.5 35.5l-1.8 4.5"/><circle class="ic-calm rust-f" cx="24" cy="38" r="2.7"/></svg>',
+feather:'<svg class="emo-ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g class="ic-feather"><path d="M38.5 8.5C29 9.5 19.5 16 15.8 26.5c-1.6 4.4-2.2 8.6-2.3 12.5 3.8-.6 8.6-2.4 13-6.2C34 26 38 17 38.5 8.5Z"/><path class="rust" d="M13.5 39C19 29.5 27 19.5 37 10.5"/><path d="M20.5 30.8l6.2.7M24.8 24.2l6.6.1M29.2 17.9l5.9-.8"/></g></svg>',
+candle:'<svg class="emo-ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle class="ic-glow" cx="24" cy="19.5" r="9.5"/><path class="ic-flame rust-f" d="M24 12.5c3.2 4 3.8 7.6.2 10.6-3.6-3-3-6.6-.2-10.6Z"/><path d="M24 23.5v3"/><path d="M20.5 38.5V27.2c1.2.9 2.3.9 3.5 0 1.2.9 2.3.9 3.5 0v11.3"/><path d="M7.5 38.5h33M12.5 38.5l-1 6M35.5 38.5l1 6"/></svg>',
+leaf:'<svg class="emo-ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g class="ic-leaf"><path d="M25 7.5C34 13.5 37.5 23.5 31.5 32.5 26.8 39.5 18 41.5 11.8 38.2 10.8 27.5 15.5 14.5 25 7.5Z"/><path class="rust" d="M13.5 36.5C18.5 28 24 19.5 30.5 12.5"/><path d="M11.8 38.2q-2.5 2.8-4.8 3.8"/></g></svg>'
+};
+function t(k){return I[lang][k]||I.en[k]||k;}
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;");}
+function songById(id){return SONGS.filter(function(s){return s.id===id;})[0];}
+var playSVG='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>';
+var pauseSVG='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>';
+function coverHTML(s,cls){
+var inner=s.cover
+?'<span class="cov-img"><img src="'+s.cover+'" alt="'+esc(s.title)+' — Ethan Noãn" loading="lazy"></span>'
+:'<span class="cov-img cov-type"><span>End Of<br>Summer</span></span>';
+return '<span class="'+cls+' covwrap cov-'+s.id+'"><span class="disc" aria-hidden="true"></span>'+inner+'</span>';
+}
+document.addEventListener("pointerdown",function(ev){
+var w=ev.target.closest(".covwrap");if(!w)return;
+w.classList.add("alive");
+clearTimeout(w._aliveT);
+w._aliveT=setTimeout(function(){w.classList.remove("alive");},1500);
+});
+function songRow(s,i){
+var side=s.audio
+?'<span class="dur">'+s.dur+'</span><button class="playbtn" data-play="'+s.id+'" aria-label="'+t("play")+" "+esc(s.title)+'">'+playSVG+'</button>'
+:(s.dur?'<span class="dur">'+s.dur+'</span>':"")+'<button class="playbtn" data-yt="'+s.id+'" aria-label="'+t("play")+" "+esc(s.title)+' — YouTube">'+playSVG+'</button><span class="yt-label">'+t(s.yt?"onYT":"ytSoon")+'</span>';
+var extra=s.id==="shipwreck"?'<div style="margin-top:8px"><a class="yt-link" href="'+YT_VIDEO+'" target="_blank" rel="noopener">'+t("watchYT")+' ↗</a></div>':"";
+return '<article class="row reveal d'+(i%3)+'"><span class="no">0'+(i+1)+'</span>'+coverHTML(s,"cov")+
+'<div><h3>'+esc(s.title)+'<span class="feel">'+esc(s.feel[lang])+'</span></h3><p>'+esc(s.desc[lang])+'</p>'+extra+'</div>'+
+'<div class="side">'+side+'</div></article>';
+}
+function songsBlock(withFeature){
+var html="";
+if(withFeature){
+html+='<div class="feature"><div class="player" id="ytPlayer" role="button" tabindex="0" aria-label="'+t("watchYT")+'">'+
+'<img src="arquivo29.jpg" alt="SHIPWRECK — Ethan Noãn"><span class="play"><span>'+playSVG+'</span></span></div>'+
+'<div><span class="soon-tag" style="transform:none;display:inline-block">'+t("lyricVideo")+'</span>'+
+'<h3 style="margin-top:14px">SHIPWRECK</h3><p class="lyric">'+t("featureLyric")+'</p><p>'+t("featureP")+'</p>'+
+'<div class="hero-cta" style="margin-top:0"><button class="btn btn-ink" data-yt="shipwreck">'+playSVG+'<span>'+t("play")+' SHIPWRECK</span></button>'+
+'<a class="btn btn-line" href="'+YT_VIDEO+'" target="_blank" rel="noopener">YouTube ↗</a></div></div></div>';
+}
+return html+'<div class="tracks">'+SONGS.map(songRow).join("")+'</div>';
+}
+var emoIdx=0;
+function renderEmo(){
+var chips=document.getElementById("emoChips"),panel=document.getElementById("emoPanel");
+chips.innerHTML=EMOS.map(function(e,i){
+return '<button class="feel-btn'+(i===emoIdx?" on":"")+'" data-emo="'+i+'">'+EMO_ICONS[e.icon]+'<span>'+esc(e.label[lang])+'</span></button>';
+}).join("");
+var s=songById(EMOS[emoIdx].song);
+var action=s.audio
+?'<button class="btn btn-ink" data-play="'+s.id+'">'+playSVG+'<span>'+t("play")+" "+esc(s.title)+'</span></button>'
+:'<button class="btn btn-ink" data-yt="'+s.id+'">'+playSVG+'<span>'+t("play")+" "+esc(s.title)+' — YouTube</span></button>';
+panel.innerHTML='<div class="emo-fade" style="display:contents">'+coverHTML(s,"cov")+
+'<div><h3>'+EMO_ICONS[EMOS[emoIdx].icon]+esc(s.title)+'</h3><p>'+esc(s.desc[lang])+'</p>'+action+'</div></div>';
+syncPlayButtons();
+}
+document.getElementById("emoChips").addEventListener("click",function(ev){
+var b=ev.target.closest("[data-emo]");if(!b)return;emoIdx=+b.dataset.emo;renderEmo();
+});
+function prodCard(p,i){
+return '<button class="prod reveal d'+(i%3)+'" data-prod="'+p.id+'" aria-label="'+t("viewPiece")+" "+esc(pf(p,"name"))+'">'+
+'<span class="ph"><img src="'+p.img+'" alt="'+esc(pf(p,"name"))+'" loading="lazy"></span>'+
+'<span class="prod-cat">'+esc(pf(p,"cat"))+'</span><h3>'+esc(pf(p,"name"))+'</h3><p>'+esc(pf(p,"short"))+'</p><span class="material">'+esc(t("materialLbl"))+': '+esc(pf(p,"material"))+'</span><span class="price">'+t("priceSoon")+' · '+t("shopStamp")+'</span></button>';
+}
+function renderProduct(id){
+var p=PRODUCTS.filter(function(x){return x.id===id;})[0]||PRODUCTS[0];
+var imgs=prodImgs(p);
+document.getElementById("prodPage").innerHTML=
+'<div class="prod-gallery"><div class="ph"><img id="prodMainImg" src="'+imgs[0]+'" alt="'+esc(pf(p,"name"))+'"></div>'+
+'<div class="prod-thumbs" role="group" aria-label="'+esc(pf(p,"name"))+'">'+
+imgs.map(function(src,i){return '<button class="prod-thumb'+(i===0?" on":"")+'" data-photo="'+src+'" aria-pressed="'+(i===0)+'" aria-label="'+t("photoOf")+" "+(i+1)+' — '+esc(pf(p,"name"))+'"><img src="'+src+'" alt="" loading="lazy"></button>';}).join("")+
+'</div></div>'+
+'<div><span class="stamp">'+t("shopStamp")+'</span><span class="prod-cat">'+esc(pf(p,"cat"))+'</span><h1>'+esc(pf(p,"name"))+'</h1>'+
+'<p class="prod-meta">'+esc(t("materialLbl"))+': '+esc(pf(p,"material"))+'</p>'+
+'<p>'+esc(pf(p,"desc"))+'</p><p style="color:var(--ink);font-weight:700">'+esc(pf(p,"short"))+'</p>'+
+'<p class="lbl">'+t("fabricDetails")+'</p><dl class="specs">'+
+pf(p,"specs").map(function(sp){return '<div><dt>'+esc(sp[0])+'</dt><dd>'+esc(sp[1])+'</dd></div>';}).join("")+
+'</dl><p class="lbl">'+t("size")+'</p><div class="sizes" id="sizes">'+
+p.sizes.map(function(s,i){return '<button class="size'+(i===Math.min(1,p.sizes.length-1)?" on":"")+'" data-size="'+s+'" style="width:auto;padding:0 16px">'+(s==="One size"?t("oneSize"):s)+'</button>';}).join("")+
+'</div><div class="closed-box"><b>'+t("shopClosedT")+'</b><br>'+t("shopClosedP")+'</div>'+
+'<div class="hero-cta"><a class="btn btn-ink" href="'+IG+'" target="_blank" rel="noopener">'+t("tellIG")+'</a>'+
+'<a class="btn btn-line" href="#shop">'+t("seeOthers")+'</a></div></div>';
+document.getElementById("sizes").addEventListener("click",function(ev){
+var b=ev.target.closest("[data-size]");if(!b)return;
+this.querySelectorAll(".size").forEach(function(x){x.classList.remove("on");});b.classList.add("on");
+});
+document.querySelectorAll(".prod-thumb").forEach(function(th){
+th.addEventListener("click",function(){
+document.querySelectorAll(".prod-thumb").forEach(function(x){x.classList.remove("on");x.setAttribute("aria-pressed","false");});
+th.classList.add("on");th.setAttribute("aria-pressed","true");
+var main=document.getElementById("prodMainImg");
+main.style.opacity="0";
+setTimeout(function(){main.src=th.dataset.photo;main.onload=function(){main.style.opacity="1";};setTimeout(function(){main.style.opacity="1";},350);},160);
+});
+});
+}
+document.addEventListener("click",function(ev){
+var b=ev.target.closest("[data-prod]");
+if(b)location.hash="#product/"+b.dataset.prod;
+});
+function renderSocials(){
+document.getElementById("socials").innerHTML=SOCIALS.map(function(s){
+return '<a class="social" href="'+s.url+'" target="_blank" rel="noopener"><span class="ic">'+s.icon+'</span>'+
+'<span><b>'+s.name+'</b><span>'+s.handle+'</span></span><span class="arr">↗</span></a>';
+}).join("");
+}
+/* ---------- player: só Wildflowers & Radio toca do arquivo ---------- */
+var audio=document.getElementById("audio");
+var cur=songById("wildflowers");
+var stemsMode=false,stemsPlaying=false,stemEls=null,secretOpen=false,currentYT=null;
+function fmt(sec){if(!isFinite(sec))return "0:00";var m=Math.floor(sec/60),s=Math.floor(sec%60);return m+":"+(s<10?"0":"")+s;}
+function isPlaying(){return stemsMode?stemsPlaying:!audio.paused;}
+function setTrack(s,play){
+cur=s;
+if(!audio.src)audio.src=s.audio;
+document.getElementById("radioTitle").textContent=s.title;
+document.getElementById("radioCover").src=s.cover;
+document.getElementById("tDur").textContent=s.dur;
+renderRadioTracks();syncPlayButtons();
+if(play)playCurrent();
+}
+function renderRadioTracks(){
+document.getElementById("radioTracks").innerHTML=SONGS.map(function(s,i){
+var sub=s.audio?s.dur+" · "+s.feel[lang]:(s.dur?s.dur+" · ":"")+t(s.yt?"onYT":"ytSoon");
+var inner='<span class="n">'+(i+1)+'</span><span class="tt"><b>'+esc(s.title)+'</b><span>'+esc(sub)+'</span></span>';
+if(s.audio)return '<button class="rtrack on" data-rtrack="'+s.id+'">'+inner+'</button>';
+return '<button class="rtrack" data-yt="'+s.id+'">'+inner+'</button>';
+}).join("");
+}
+document.getElementById("radioTracks").addEventListener("click",function(ev){
+var b=ev.target.closest("[data-rtrack]");if(!b)return;
+togglePlay();
+});
+function playCurrent(){
+if(stemsMode&&stemEls){
+stemEls.forEach(function(el){var p=el.play();if(p&&p.catch)p.catch(function(){});});
+stemsPlaying=true;
+}else{
+if(!audio.src)audio.src=cur.audio;
+var p=audio.play();if(p&&p.catch)p.catch(function(){});
+}
+syncPlayButtons();
+}
+function pauseAll(){
+if(stemEls)stemEls.forEach(function(el){el.pause();});
+stemsPlaying=false;
+audio.pause();
+syncPlayButtons();
+}
+function togglePlay(){if(isPlaying())pauseAll();else playCurrent();}
+document.getElementById("mainBtn").addEventListener("click",togglePlay);
+function restart(){
+seekTo(0);playCurrent();
+}
+document.getElementById("nextBtn").addEventListener("click",restart);
+document.getElementById("prevBtn").addEventListener("click",restart);
+audio.addEventListener("ended",syncPlayButtons);
+function updateProgress(curT,dur){
+document.getElementById("tCur").textContent=fmt(curT);
+document.getElementById("fill").style.width=(dur?curT/dur*100:0)+"%";
+}
+audio.addEventListener("timeupdate",function(){
+if(!stemsMode)updateProgress(audio.currentTime,audio.duration);
+});
+audio.addEventListener("loadedmetadata",function(){
+document.getElementById("tDur").textContent=fmt(audio.duration);
+});
+function seekTo(t){
+if(stemsMode&&stemEls){
+stemEls.forEach(function(el){try{el.currentTime=t;}catch(e){}});
+updateProgress(t,stemEls[0].duration);
+}else if(audio.duration){
+audio.currentTime=t;
+updateProgress(t,audio.duration);
+}
+}
+document.getElementById("progress").addEventListener("click",function(ev){
+var dur=stemsMode&&stemEls?stemEls[0].duration:audio.duration;
+if(!dur)return;
+var r=this.querySelector(".bar").getBoundingClientRect();
+seekTo(Math.min(1,Math.max(0,(ev.clientX-r.left)/r.width))*dur);
+});
+function syncPlayButtons(){
+var playing=isPlaying();
+document.body.classList.toggle("is-playing",playing);
+document.getElementById("mainIcon").innerHTML=playing?'<path d="M6 5h4v14H6zM14 5h4v14h-4z"/>':'<path d="M8 5v14l11-7z"/>';
+document.getElementById("radio").classList.toggle("playing-eq",playing);
+document.getElementById("miniEq").style.display=playing?"flex":"none";
+document.getElementById("miniPlay").style.display=playing?"none":"grid";
+document.getElementById("miniBtn").classList.toggle("playing-eq",playing);
+document.querySelectorAll("[data-play]").forEach(function(el){
+el.classList.toggle("playing",playing);
+el.innerHTML=playing?pauseSVG:playSVG;
+el.setAttribute("aria-label",(playing?t("pause"):t("play"))+" "+songById(el.dataset.play).title);
+});
+renderRadioTracks();
+syncBar();
+}
+audio.addEventListener("play",syncPlayButtons);
+audio.addEventListener("pause",syncPlayButtons);
+document.addEventListener("click",function(ev){
+var b=ev.target.closest("[data-play]");if(!b)return;
+togglePlay();
+expandRadio();
+});
+document.addEventListener("click",function(ev){
+var b=ev.target.closest("[data-yt]");if(!b)return;
+openYT(songById(b.dataset.yt));
+});
+/* minimize to a draggable button */
+var radio=document.getElementById("radio"),mini=document.getElementById("miniBtn");
+function place(el,x,y){
+var w=el.offsetWidth,h=el.offsetHeight;
+x=Math.min(Math.max(8,x),window.innerWidth-w-8);
+y=Math.min(Math.max(8,y),window.innerHeight-h-8);
+el.style.left=x+"px";el.style.top=y+"px";el.style.right="auto";el.style.bottom="auto";
+return{x:x,y:y};
+}
+function bottomPad(){return 16;}
+function initPos(){
+var y=window.innerHeight-76-bottomPad();
+place(mini,window.innerWidth-76,y);
+}
+function expandRadio(){
+if(!document.body.classList.contains("radio-min"))return;
+var r=mini.getBoundingClientRect();
+document.body.classList.remove("radio-min");
+place(radio,r.right-radio.offsetWidth,r.bottom-radio.offsetHeight);
+}
+function minimizeRadio(){
+var r=radio.getBoundingClientRect();
+document.body.classList.add("radio-min");
+place(mini,r.right-60,r.bottom-60);
+}
+document.getElementById("minBtn").addEventListener("click",function(ev){ev.stopPropagation();minimizeRadio();});
+function makeDraggable(el,handle,onTap){
+var sx,sy,ox,oy,dragging=false,moved=false;
+handle.addEventListener("pointerdown",function(ev){
+if(ev.target.closest(".minbtn"))return;
+var r=el.getBoundingClientRect();
+sx=ev.clientX;sy=ev.clientY;ox=r.left;oy=r.top;dragging=true;moved=false;
+handle.setPointerCapture(ev.pointerId);
+});
+handle.addEventListener("pointermove",function(ev){
+if(!dragging)return;
+var dx=ev.clientX-sx,dy=ev.clientY-sy;
+if(Math.abs(dx)+Math.abs(dy)>7)moved=true;
+if(moved)place(el,ox+dx,oy+dy);
+});
+function end(){
+if(!dragging)return;dragging=false;
+if(!moved&&onTap)onTap();
+}
+handle.addEventListener("pointerup",end);
+handle.addEventListener("pointercancel",function(){dragging=false;});
+}
+makeDraggable(mini,mini,function(){expandRadio();});
+makeDraggable(radio,document.getElementById("radioHead"),null);
+window.addEventListener("resize",function(){
+[radio,mini].forEach(function(el){
+if(el.style.left)place(el,parseFloat(el.style.left),parseFloat(el.style.top));
+});
+});
+/* ---------- barzinho do Texas: palco e segredo da caixa de som ---------- */
+var STEMS=[
+{id:"voz",nameKey:"stemVoice",descKey:"stemVoiceD",src:"arquivo30.mp3",on:true},
+{id:"violao",nameKey:"stemGuitar",descKey:"stemGuitarD",src:"arquivo31.mp3",on:true},
+{id:"outros",nameKey:"stemOther",descKey:"stemOtherD",src:"arquivo32.mp3",on:true},
+{id:"baixo",nameKey:"stemBass",descKey:"stemBassD",src:"arquivo33.mp3",on:true},
+{id:"bateria",nameKey:"stemDrums",descKey:"stemDrumsD",src:"arquivo34.mp3",on:true}
+];
+function applyStemVolumes(ramp){
+if(!stemEls)return;
+stemEls.forEach(function(el,i){
+var target=STEMS[i].on?0.95:0;
+if(!ramp){el.volume=target;return;}
+var from=el.volume,t0=performance.now();
+(function step(){
+var k=Math.min(1,(performance.now()-t0)/320);
+el.volume=from+(target-from)*k;
+if(k<1)requestAnimationFrame(step);
+})();
+});
+}
+function initStems(){
+if(stemEls)return;
+stemEls=STEMS.map(function(st){
+var el=new Audio();
+el.preload="auto";el.src=st.src;
+return el;
+});
+stemEls[0].addEventListener("timeupdate",function(){
+if(stemsMode)updateProgress(stemEls[0].currentTime,stemEls[0].duration);
+});
+stemEls[0].addEventListener("ended",function(){
+stemEls.forEach(function(el){el.pause();try{el.currentTime=0;}catch(e){}});
+stemsPlaying=false;updateProgress(0,stemEls[0].duration);syncPlayButtons();
+});
+/* relógio único: corrige qualquer desvio entre os instrumentos */
+setInterval(function(){
+if(!stemsMode||!stemsPlaying||!stemEls)return;
+var t=stemEls[0].currentTime;
+stemEls.forEach(function(el,i){
+if(i>0&&Math.abs(el.currentTime-t)>.28){try{el.currentTime=t;}catch(e){}}
+});
+},2000);
+}
+function switchToStems(){
+initStems();
+if(stemsMode)return;
+var t=audio.currentTime||0,wasPlaying=!audio.paused;
+stemsMode=true;
+applyStemVolumes(false);
+stemEls.forEach(function(el){try{el.currentTime=t;}catch(e){}});
+if(wasPlaying){
+stemEls.forEach(function(el){var p=el.play();if(p&&p.catch)p.catch(function(){});});
+stemsPlaying=true;
+audio.pause();
+}
+syncPlayButtons();
+}
+function renderStems(){
+var row=document.getElementById("stemRow");
+row.innerHTML="";
+STEMS.forEach(function(st){
+var b=document.createElement("button");
+b.className="stem"+(st.on?" on":"")+(isPlaying()?" playing":"");
+b.setAttribute("aria-pressed",String(st.on));
+b.setAttribute("aria-label",t(st.nameKey)+" — "+t(st.on?"stemOn":"stemOff"));
+b.innerHTML='<div class="s-name">'+esc(t(st.nameKey))+'</div><div class="s-desc">'+esc(t(st.descKey))+'</div>'+
+'<div class="s-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>'+
+'<div class="s-state">'+esc(t(st.on?"stemOn":"stemOff"))+'</div>';
+b.addEventListener("click",function(){
+st.on=!st.on;
+if(!stemsMode)switchToStems();
+b.classList.toggle("on",st.on);
+b.setAttribute("aria-pressed",String(st.on));
+b.setAttribute("aria-label",t(st.nameKey)+" — "+t(st.on?"stemOn":"stemOff"));
+b.querySelector(".s-state").textContent=t(st.on?"stemOn":"stemOff");
+/* só o volume muda: o instrumento continua tocando por baixo, no mesmo relógio */
+applyStemVolumes(true);
+});
+row.appendChild(b);
+});
+}
+function updateSecretLabel(){
+document.getElementById("secretBtn").textContent=t(secretOpen?"secretClose":"secretOpen");
+document.getElementById("speakerHot").setAttribute("aria-label",t("speakerAria"));
+}
+function setSecret(open){
+secretOpen=open;
+document.getElementById("stemsPanel").classList.toggle("open",open);
+document.getElementById("speakerHot").setAttribute("aria-expanded",String(open));
+document.getElementById("secretBtn").setAttribute("aria-expanded",String(open));
+updateSecretLabel();
+if(open)switchToStems();
+}
+document.getElementById("speakerHot").addEventListener("click",function(){
+var opening=!secretOpen;
+setSecret(opening);
+if(opening){
+/* a tela desce suave até o modificador dos instrumentos */
+setTimeout(function(){
+document.getElementById("stemsPanel").scrollIntoView({behavior:"smooth",block:"start"});
+},420);
+}
+});
+document.getElementById("secretBtn").addEventListener("click",function(){setSecret(!secretOpen);});
+document.getElementById("barPlay").addEventListener("click",togglePlay);
+function syncBar(){
+var playing=isPlaying();
+document.getElementById("barPlayLabel").textContent=t(playing?"barPauseT":"barPlayT");
+document.getElementById("barPlayIcon").innerHTML=playing?'<path d="M6 5h4v14H6zM14 5h4v14h-4z"/>':'<path d="M8 5v14l11-7z"/>';
+document.getElementById("barFrame").classList.toggle("bar-playing",playing);
+document.querySelectorAll(".stem").forEach(function(b){b.classList.toggle("playing",playing);});
+}
+/* ---------- mini tela do YouTube ---------- */
+function renderYT(s){
+var screen=document.getElementById("ytScreen");
+document.getElementById("ytMiniTitle").textContent=s.title;
+screen.innerHTML="";
+if(s.yt){
+var f=document.createElement("iframe");
+f.src=YT_EMBED;
+f.title=s.title+" — Ethan Noãn (YouTube)";
+f.allow="accelerometer; autoplay; encrypted-media; picture-in-picture";
+f.allowFullscreen=true;
+screen.appendChild(f);
+}else{
+screen.innerHTML='<div class="yt-soon"><div><div class="hand">'+esc(t("ytSoonT"))+'</div>'+
+'<p>'+esc(t("ytSoonP").replace("{title}",s.title))+'</p>'+
+'<a class="btn btn-line" href="'+YT_CHANNEL+'" target="_blank" rel="noopener">'+esc(t("onChannel"))+' ↗</a></div></div>';
+}
+}
+function openYT(s){
+if(!s)return;
+pauseAll();
+currentYT=s;
+renderYT(s);
+document.getElementById("ytMini").classList.add("open");
+}
+function closeYT(){
+document.getElementById("ytMini").classList.remove("open");
+document.getElementById("ytScreen").innerHTML="";
+currentYT=null;
+}
+document.getElementById("ytMiniClose").addEventListener("click",closeYT);
+document.addEventListener("keydown",function(e){if(e.key==="Escape")closeYT();});
+/* ---------- vídeos: tocam quando entram na tela, sem escurecer com a rolagem ---------- */
+(function(){
+var ioVideo=new IntersectionObserver(function(entries){
+entries.forEach(function(en){
+var v=en.target.querySelector("video");if(!v)return;
+if(en.isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){});}
+else v.pause();
+});
+},{threshold:.08});
+ioVideo.observe(document.getElementById("studioWrap"));
+/* relógio da câmera do estúdio */
+var studioVideo=document.getElementById("studioVideo"),studioTc=document.getElementById("studioTc");
+setInterval(function(){
+if(!studioVideo||studioVideo.paused)return;
+var t=studioVideo.currentTime,m=Math.floor(t/60),s=Math.floor(t%60),f=Math.floor((t%1)*24);
+studioTc.textContent="00:"+(m<10?"0":"")+m+":"+(s<10?"0":"")+s+":"+(f<10?"0":"")+f;
+},90);
+})();
+/* ---------- language ---------- */
+function applyLang(){
+document.documentElement.lang=lang==="pt"?"pt-BR":lang;
+document.querySelectorAll("[data-i]").forEach(function(el){el.innerHTML=t(el.dataset.i);});
+document.getElementById("homeSongs").innerHTML=songsBlock(false);
+document.getElementById("allSongs").innerHTML=songsBlock(true);
+document.getElementById("homeProds").innerHTML=PRODUCTS.map(prodCard).join("");
+document.getElementById("shopProds").innerHTML=PRODUCTS.map(prodCard).join("");
+renderEmo();renderSocials();renderStems();updateSecretLabel();
+if(currentYT)renderYT(currentYT);
+syncPlayButtons();
+var h=(location.hash||"").slice(1).split("/");
+if(h[0]==="product")renderProduct(h[1]);
+bindYT();observeReveals();
+}
+document.getElementById("langSel").addEventListener("change",function(){lang=this.value;applyLang();});
+function bindYT(){
+var el=document.getElementById("ytPlayer");if(!el||el.dataset.bound)return;el.dataset.bound="1";
+function go(){pauseAll();el.innerHTML='<iframe src="'+YT_EMBED+'" title="SHIPWRECK — Ethan Noãn (YouTube)" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';el.style.cursor="default";}
+el.addEventListener("click",go);
+el.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();go();}});
+}
+/* ---------- routing / motion ---------- */
+var ROUTES=["home","about","music","shop","contact","product"];
+function route(){
+var parts=(location.hash||"#home").slice(1).split("/"),name=parts[0];
+if(ROUTES.indexOf(name)<0)name="home";
+if(name==="product")renderProduct(parts[1]);
+ROUTES.forEach(function(r){document.getElementById("view-"+r).classList.toggle("on",r===name);});
+document.querySelectorAll("#nav a").forEach(function(a){
+a.classList.toggle("active",a.dataset.route===name||(name==="product"&&a.dataset.route==="shop"));
+});
+window.scrollTo(0,0);
+requestAnimationFrame(function(){observeReveals();});
+}
+window.addEventListener("hashchange",route);
+var io=new IntersectionObserver(function(entries){
+entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}});
+},{threshold:.1,rootMargin:"0px 0px -5% 0px"});
+function observeReveals(){
+document.querySelectorAll(".view.on .reveal:not(.in)").forEach(function(el){io.observe(el);});
+}
+var header=document.getElementById("header"),heroMedia=document.getElementById("heroMedia"),ticking=false;
+window.addEventListener("scroll",function(){
+if(ticking)return;ticking=true;
+requestAnimationFrame(function(){
+var y=window.scrollY;
+header.classList.toggle("solid",y>40);
+if(heroMedia&&y<window.innerHeight*1.2)heroMedia.style.transform="translateY("+(y*0.18)+"px)";
+ticking=false;
+});
+},{passive:true});
+applyLang();
+route();
+initPos();
+</script>
+</body>
+</html>
